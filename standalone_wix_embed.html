@@ -1,0 +1,2974 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AlKadasi Soft | خبير واستشاري أنظمة Oracle APEX والذكاء الاصطناعي المؤسسي</title>
+  <meta name="description" content="البورتفوليو الرسمي لـ AlKadasi Soft - متخصص في هندسة وتطوير أنظمة Oracle APEX المؤسسية، حلول ERP الشاملة، أمان قواعد بيانات Oracle (VPD)، ودمج الذكاء الاصطناعي.">
+  <meta name="keywords" content="Oracle APEX, Oracle Database, PL/SQL, ERP, AlKadasi Soft, القدسي سوفت, أوراكل ابكس, VPD Security, ORDS, FastAPI, AI Multi-Agent">
+  <meta name="author" content="AlKadasi Soft">
+  
+  <!-- Open Graph / Meta -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AlKadasi Soft | Senior Oracle APEX & AI Enterprise Architect">
+  <meta property="og:description" content="هندسة وتطوير أنظمة أوراكل أبكس المؤسسية وحلول الـ ERP وتأمين قواعد البيانات والذكاء الاصطناعي.">
+  
+  <!-- CSS Stylesheet -->
+  <style>
+/* ==========================================================================
+   AlKadasi Soft - Premium Enterprise Portfolio Design System
+   Architecture: Glassmorphism / Cyber-Corporate / Multi-Theme / Bilingual
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Google Fonts Import
+   -------------------------------------------------------------------------- */
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap');
+
+/* --------------------------------------------------------------------------
+   CSS Variables & Design Tokens
+   -------------------------------------------------------------------------- */
+:root {
+  /* Color Palette - Cyber Dark (Default) */
+  --bg-primary: #070a13;
+  --bg-secondary: #0d1322;
+  --bg-tertiary: #141d33;
+  --bg-card: rgba(16, 24, 44, 0.65);
+  --bg-card-hover: rgba(22, 33, 60, 0.85);
+  --bg-card-subtle: rgba(255, 255, 255, 0.03);
+  
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --text-highlight: #38bdf8;
+  
+  --accent-cyan: #0ea5e9;
+  --accent-blue: #3b82f6;
+  --accent-indigo: #6366f1;
+  --accent-purple: #8b5cf6;
+  --accent-emerald: #10b981;
+  --accent-amber: #f59e0b;
+  --accent-rose: #f43f5e;
+  
+  --gradient-primary: linear-gradient(135deg, #0ea5e9 0%, #6366f1 100%);
+  --gradient-accent: linear-gradient(135deg, #38bdf8 0%, #818cf8 50%, #c084fc 100%);
+  --gradient-gold: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+  --gradient-emerald: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  --gradient-dark-card: linear-gradient(145deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0.01) 100%);
+  
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-glow: rgba(56, 189, 248, 0.35);
+  --border-card: rgba(148, 163, 184, 0.12);
+  
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.5);
+  --shadow-glow: 0 0 35px rgba(14, 165, 233, 0.2);
+  --shadow-glow-purple: 0 0 35px rgba(99, 102, 241, 0.2);
+
+  --font-arabic: 'Cairo', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-latin: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --nav-height: 80px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-full: 9999px;
+  
+  --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Light Theme Variables */
+[data-theme="light"] {
+  --bg-primary: #f8fafc;
+  --bg-secondary: #f1f5f9;
+  --bg-tertiary: #e2e8f0;
+  --bg-card: rgba(255, 255, 255, 0.82);
+  --bg-card-hover: rgba(255, 255, 255, 0.96);
+  --bg-card-subtle: rgba(0, 0, 0, 0.02);
+  
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --text-highlight: #0284c7;
+  
+  --border-subtle: rgba(0, 0, 0, 0.07);
+  --border-glow: rgba(2, 132, 199, 0.35);
+  --border-card: rgba(15, 23, 42, 0.08);
+  
+  --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.04);
+  --shadow-md: 0 8px 20px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 16px 36px rgba(15, 23, 42, 0.12);
+  --shadow-glow: 0 0 35px rgba(2, 132, 199, 0.15);
+  --shadow-glow-purple: 0 0 35px rgba(99, 102, 241, 0.15);
+}
+
+/* --------------------------------------------------------------------------
+   Reset & Global Styles
+   -------------------------------------------------------------------------- */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--font-arabic);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.65;
+  overflow-x: hidden;
+  transition: background-color var(--transition-normal), color var(--transition-normal);
+  position: relative;
+  min-height: 100vh;
+}
+
+body[dir="ltr"] {
+  font-family: var(--font-latin);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--bg-tertiary);
+  border-radius: var(--radius-full);
+  border: 2px solid var(--bg-primary);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-cyan);
+}
+
+/* Selection */
+::selection {
+  background: rgba(14, 165, 233, 0.3);
+  color: #fff;
+}
+
+/* Subtle Ambient Glow Background Elements */
+.ambient-glow-1, .ambient-glow-2, .ambient-glow-3 {
+  position: fixed;
+  border-radius: 50%;
+  filter: blur(120px);
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.35;
+  transition: opacity var(--transition-slow);
+}
+[data-theme="light"] .ambient-glow-1,
+[data-theme="light"] .ambient-glow-2,
+[data-theme="light"] .ambient-glow-3 {
+  opacity: 0.2;
+}
+.ambient-glow-1 {
+  width: 550px;
+  height: 550px;
+  background: radial-gradient(circle, var(--accent-cyan) 0%, rgba(14, 165, 233, 0) 70%);
+  top: -100px;
+  right: -100px;
+  animation: floatOrb 18s ease-in-out infinite alternate;
+}
+.ambient-glow-2 {
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, var(--accent-indigo) 0%, rgba(99, 102, 241, 0) 70%);
+  bottom: 10%;
+  left: -150px;
+  animation: floatOrb 22s ease-in-out infinite alternate-reverse;
+}
+.ambient-glow-3 {
+  width: 450px;
+  height: 450px;
+  background: radial-gradient(circle, var(--accent-purple) 0%, rgba(139, 92, 246, 0) 70%);
+  top: 45%;
+  right: 20%;
+  animation: floatOrb 15s ease-in-out infinite alternate;
+}
+
+@keyframes floatOrb {
+  0% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(40px, 60px) scale(1.1); }
+  100% { transform: translate(-30px, -40px) scale(0.95); }
+}
+
+/* --------------------------------------------------------------------------
+   Layout & Container Utilities
+   -------------------------------------------------------------------------- */
+.container {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+  position: relative;
+  z-index: 1;
+}
+
+section {
+  padding: 100px 0;
+  position: relative;
+  z-index: 1;
+}
+
+.text-gradient {
+  background: var(--gradient-accent);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+.text-gradient-cyan {
+  background: linear-gradient(135deg, #38bdf8 0%, #0ea5e9 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+.text-gradient-gold {
+  background: var(--gradient-gold);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+.section-header {
+  text-align: center;
+  max-width: 780px;
+  margin: 0 auto 64px auto;
+}
+
+.section-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 16px;
+  background: rgba(14, 165, 233, 0.1);
+  border: 1px solid rgba(14, 165, 233, 0.25);
+  border-radius: var(--radius-full);
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--accent-cyan);
+  margin-bottom: 16px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.section-title {
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  font-weight: 800;
+  line-height: 1.25;
+  margin-bottom: 18px;
+  letter-spacing: -0.02em;
+}
+
+.section-subtitle {
+  font-size: 1.125rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+/* --------------------------------------------------------------------------
+   Buttons & Interactive Elements
+   -------------------------------------------------------------------------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 13px 28px;
+  border-radius: var(--radius-md);
+  font-size: 1rem;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all var(--transition-fast);
+  border: 1px solid transparent;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-primary {
+  background: var(--gradient-primary);
+  color: #ffffff;
+  box-shadow: 0 4px 20px rgba(14, 165, 233, 0.35);
+}
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(14, 165, 233, 0.5);
+  color: #ffffff;
+}
+
+.btn-secondary {
+  background: var(--bg-card);
+  color: var(--text-primary);
+  border-color: var(--border-subtle);
+  backdrop-filter: blur(12px);
+}
+.btn-secondary:hover {
+  background: var(--bg-card-hover);
+  border-color: var(--accent-cyan);
+  color: var(--text-primary);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
+}
+
+.btn-outline-cyan {
+  background: rgba(14, 165, 233, 0.08);
+  color: var(--accent-cyan);
+  border-color: rgba(14, 165, 233, 0.35);
+}
+.btn-outline-cyan:hover {
+  background: rgba(14, 165, 233, 0.18);
+  border-color: var(--accent-cyan);
+  transform: translateY(-2px);
+}
+
+.btn-sm {
+  padding: 8px 16px;
+  font-size: 0.875rem;
+  border-radius: var(--radius-sm);
+}
+
+.btn-lg {
+  padding: 16px 36px;
+  font-size: 1.125rem;
+  border-radius: var(--radius-lg);
+}
+
+/* Pulse Dot */
+.pulse-dot {
+  width: 8px;
+  height: 8px;
+  background-color: var(--accent-emerald);
+  border-radius: 50%;
+  position: relative;
+}
+.pulse-dot::after {
+  content: '';
+  position: absolute;
+  inset: -3px;
+  border-radius: 50%;
+  border: 2px solid var(--accent-emerald);
+  animation: pulseAnim 2s infinite;
+}
+@keyframes pulseAnim {
+  0% { transform: scale(0.9); opacity: 1; }
+  100% { transform: scale(2.4); opacity: 0; }
+}
+
+/* --------------------------------------------------------------------------
+   Sticky Glass Navigation
+   -------------------------------------------------------------------------- */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: var(--nav-height);
+  z-index: 1000;
+  transition: all var(--transition-normal);
+}
+
+.navbar.scrolled {
+  background: rgba(7, 10, 19, 0.8);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-md);
+  height: 72px;
+}
+[data-theme="light"] .navbar.scrolled {
+  background: rgba(248, 250, 252, 0.88);
+}
+
+.nav-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: var(--text-primary);
+}
+
+.brand-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  background: var(--gradient-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #fff;
+  box-shadow: 0 4px 15px rgba(14, 165, 233, 0.4);
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+}
+.brand-name {
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+}
+.brand-tag {
+  font-size: 0.725rem;
+  font-weight: 600;
+  color: var(--accent-cyan);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  list-style: none;
+}
+
+.nav-link {
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: color var(--transition-fast);
+  position: relative;
+  padding: 6px 0;
+}
+.nav-link:hover, .nav-link.active {
+  color: var(--accent-cyan);
+}
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--gradient-primary);
+  transition: width var(--transition-fast);
+  border-radius: var(--radius-full);
+}
+.nav-link:hover::after, .nav-link.active::after {
+  width: 100%;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.theme-toggle-btn, .lang-toggle-btn {
+  background: var(--bg-card-subtle);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-primary);
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 1.1rem;
+  transition: all var(--transition-fast);
+}
+.lang-toggle-btn {
+  width: auto;
+  padding: 0 12px;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+.theme-toggle-btn:hover, .lang-toggle-btn:hover {
+  border-color: var(--accent-cyan);
+  color: var(--accent-cyan);
+  background: var(--bg-card);
+}
+
+.mobile-nav-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--text-primary);
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+/* --------------------------------------------------------------------------
+   Hero Section
+   -------------------------------------------------------------------------- */
+.hero-section {
+  min-height: 100vh;
+  padding-top: calc(var(--nav-height) + 40px);
+  padding-bottom: 80px;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.hero-badge-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 18px;
+  background: rgba(14, 165, 233, 0.1);
+  border: 1px solid rgba(14, 165, 233, 0.3);
+  border-radius: var(--radius-full);
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--accent-cyan);
+}
+
+.hero-title {
+  font-size: clamp(2.4rem, 5vw, 3.8rem);
+  font-weight: 900;
+  line-height: 1.18;
+  letter-spacing: -0.025em;
+}
+
+.hero-subtitle {
+  font-size: 1.25rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  max-width: 620px;
+}
+
+.hero-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 10px;
+}
+
+.hero-tech-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 20px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border-subtle);
+}
+.hero-tech-label {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+.tech-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-full);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+.tech-pill:hover {
+  border-color: var(--accent-cyan);
+  color: var(--text-primary);
+}
+
+/* Hero Visual / Terminal Glass Card */
+.hero-visual {
+  position: relative;
+}
+
+.terminal-glass-card {
+  background: var(--bg-card);
+  backdrop-filter: blur(24px);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-lg), var(--shadow-glow);
+  overflow: hidden;
+  position: relative;
+}
+
+.terminal-header {
+  background: rgba(0, 0, 0, 0.25);
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--border-subtle);
+}
+.terminal-dots {
+  display: flex;
+  gap: 8px;
+}
+.t-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+.t-red { background: #ef4444; }
+.t-yellow { background: #f59e0b; }
+.t-green { background: #10b981; }
+
+.terminal-title {
+  font-size: 0.8rem;
+  font-family: var(--font-mono);
+  color: var(--text-muted);
+  letter-spacing: 0.5px;
+}
+
+.terminal-body {
+  padding: 24px;
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  line-height: 1.8;
+  color: #cbd5e1;
+}
+
+.terminal-line {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+.t-prompt {
+  color: var(--accent-cyan);
+  font-weight: bold;
+}
+.t-cmd {
+  color: #f8fafc;
+}
+.t-output {
+  padding-left: 24px;
+  color: var(--accent-emerald);
+}
+.t-keyword { color: #818cf8; }
+.t-string { color: #38bdf8; }
+.t-comment { color: #64748b; font-style: italic; }
+
+.floating-stat-badge {
+  position: absolute;
+  padding: 14px 20px;
+  background: var(--bg-card);
+  backdrop-filter: blur(18px);
+  border: 1px solid var(--border-glow);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  z-index: 2;
+  animation: floatStat 5s ease-in-out infinite alternate;
+}
+.stat-badge-1 {
+  top: -24px;
+  right: -20px;
+}
+.stat-badge-2 {
+  bottom: -24px;
+  left: -20px;
+  animation-delay: -2.5s;
+}
+@keyframes floatStat {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-10px); }
+}
+
+.stat-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+}
+.stat-icon.cyan {
+  background: rgba(14, 165, 233, 0.15);
+  color: var(--accent-cyan);
+}
+.stat-icon.gold {
+  background: rgba(245, 158, 11, 0.15);
+  color: var(--accent-amber);
+}
+
+.stat-info .stat-num {
+  font-size: 1.35rem;
+  font-weight: 800;
+  line-height: 1.1;
+  color: var(--text-primary);
+}
+.stat-info .stat-lbl {
+  font-size: 0.775rem;
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+/* --------------------------------------------------------------------------
+   Counters Section
+   -------------------------------------------------------------------------- */
+.counters-section {
+  padding: 40px 0 80px 0;
+}
+
+.counters-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.counter-card {
+  background: var(--bg-card);
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-lg);
+  padding: 32px 24px;
+  text-align: center;
+  transition: transform var(--transition-fast), border-color var(--transition-fast);
+  position: relative;
+  overflow: hidden;
+}
+.counter-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: var(--gradient-primary);
+  opacity: 0;
+  transition: opacity var(--transition-fast);
+}
+.counter-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--accent-cyan);
+  box-shadow: var(--shadow-md);
+}
+.counter-card:hover::before {
+  opacity: 1;
+}
+
+.counter-number {
+  font-size: clamp(2.5rem, 4vw, 3.25rem);
+  font-weight: 900;
+  line-height: 1;
+  margin-bottom: 10px;
+  color: var(--text-primary);
+}
+
+.counter-label {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+/* --------------------------------------------------------------------------
+   Specialized Capabilities & Expertise
+   -------------------------------------------------------------------------- */
+.capabilities-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+}
+
+.capability-card {
+  background: var(--bg-card);
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-xl);
+  padding: 36px;
+  transition: all var(--transition-normal);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  position: relative;
+  overflow: hidden;
+}
+.capability-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--border-glow);
+  box-shadow: var(--shadow-lg), var(--shadow-glow);
+}
+
+.capability-icon-wrap {
+  width: 64px;
+  height: 64px;
+  border-radius: var(--radius-lg);
+  background: rgba(14, 165, 233, 0.1);
+  border: 1px solid rgba(14, 165, 233, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.85rem;
+  color: var(--accent-cyan);
+  margin-bottom: 4px;
+}
+
+.capability-title {
+  font-size: 1.45rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.capability-desc {
+  color: var(--text-secondary);
+  font-size: 0.975rem;
+  line-height: 1.7;
+}
+
+.capability-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.capability-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9rem;
+  color: var(--text-primary);
+  font-weight: 600;
+}
+.capability-item svg {
+  color: var(--accent-emerald);
+  flex-shrink: 0;
+}
+
+/* --------------------------------------------------------------------------
+   Major Enterprise Projects Showcase
+   -------------------------------------------------------------------------- */
+.projects-filter-bar {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 48px;
+}
+
+.filter-btn {
+  padding: 10px 22px;
+  border-radius: var(--radius-full);
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+  font-size: 0.925rem;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+.filter-btn:hover, .filter-btn.active {
+  background: var(--gradient-primary);
+  color: #fff;
+  border-color: transparent;
+  box-shadow: 0 4px 16px rgba(14, 165, 233, 0.3);
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+  gap: 32px;
+}
+
+.project-card {
+  background: var(--bg-card);
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  transition: all var(--transition-normal);
+  display: flex;
+  flex-direction: column;
+}
+.project-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--border-glow);
+  box-shadow: var(--shadow-lg), var(--shadow-glow);
+}
+
+.project-preview-header {
+  height: 220px;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.project-visual-pattern {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-size: cover;
+  background-position: center;
+  opacity: 0.9;
+  transition: transform var(--transition-slow);
+}
+.project-card:hover .project-visual-pattern {
+  transform: scale(1.05);
+}
+
+.project-badge-tag {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  padding: 6px 14px;
+  background: rgba(7, 10, 19, 0.75);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-full);
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--accent-cyan);
+}
+[dir="ltr"] .project-badge-tag {
+  right: auto;
+  left: 16px;
+}
+
+.project-body {
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  gap: 16px;
+}
+
+.project-title {
+  font-size: 1.35rem;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.project-desc {
+  font-size: 0.925rem;
+  color: var(--text-secondary);
+  line-height: 1.65;
+}
+
+.project-tech-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 14px;
+}
+
+.project-tech-tag {
+  padding: 4px 10px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+.project-card:hover .project-tech-tag {
+  color: var(--text-secondary);
+  border-color: rgba(14, 165, 233, 0.2);
+}
+
+.project-card-footer {
+  padding: 16px 28px;
+  border-top: 1px solid var(--border-subtle);
+  background: rgba(0, 0, 0, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.project-link-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--accent-cyan);
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  background: none;
+  border: none;
+  font-family: inherit;
+  transition: gap var(--transition-fast);
+}
+.project-link-btn:hover {
+  gap: 12px;
+}
+
+/* --------------------------------------------------------------------------
+   Interactive Architecture Visualizer
+   -------------------------------------------------------------------------- */
+.architecture-section {
+  background: linear-gradient(180deg, transparent 0%, rgba(14, 165, 233, 0.03) 50%, transparent 100%);
+}
+
+.architecture-box {
+  background: var(--bg-card);
+  backdrop-filter: blur(20px);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-xl);
+  padding: 48px;
+  box-shadow: var(--shadow-lg);
+}
+
+.arch-flow-diagram {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  position: relative;
+  margin-top: 40px;
+}
+
+.arch-node {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 24px 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  position: relative;
+  transition: all var(--transition-fast);
+}
+.arch-node:hover {
+  border-color: var(--accent-cyan);
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-glow);
+}
+
+.arch-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: rgba(14, 165, 233, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  color: var(--accent-cyan);
+}
+
+.arch-node-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.arch-node-desc {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.arch-node-tag {
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: var(--radius-full);
+  background: rgba(99, 102, 241, 0.15);
+  color: var(--accent-indigo);
+}
+
+/* --------------------------------------------------------------------------
+   Services Offered Section
+   -------------------------------------------------------------------------- */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 28px;
+}
+
+.service-card {
+  background: var(--bg-card);
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-xl);
+  padding: 36px;
+  transition: all var(--transition-normal);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.service-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--accent-cyan);
+  box-shadow: var(--shadow-md);
+}
+
+.service-num {
+  font-family: var(--font-mono);
+  font-size: 1.85rem;
+  font-weight: 800;
+  color: rgba(14, 165, 233, 0.3);
+}
+
+.service-title {
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.service-desc {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+/* --------------------------------------------------------------------------
+   Contact & Consultation Section
+   -------------------------------------------------------------------------- */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 50px;
+  align-items: start;
+}
+
+.contact-info-card {
+  background: var(--bg-card);
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-xl);
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.contact-channel {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  text-decoration: none;
+  color: var(--text-primary);
+  padding: 16px;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  transition: all var(--transition-fast);
+}
+.contact-channel:hover {
+  background: rgba(14, 165, 233, 0.08);
+  border-color: var(--accent-cyan);
+  transform: translateX(-4px);
+}
+[dir="ltr"] .contact-channel:hover {
+  transform: translateX(4px);
+}
+
+.channel-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+}
+.channel-icon.wa { background: rgba(16, 185, 129, 0.15); color: #10b981; }
+.channel-icon.mail { background: rgba(14, 165, 233, 0.15); color: #0ea5e9; }
+.channel-icon.web { background: rgba(99, 102, 241, 0.15); color: #6366f1; }
+
+.channel-text .channel-title {
+  font-size: 0.825rem;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+.channel-text .channel-val {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.contact-form-card {
+  background: var(--bg-card);
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-xl);
+  padding: 40px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: var(--text-primary);
+}
+
+.form-input, .form-textarea, .form-select {
+  width: 100%;
+  padding: 14px 18px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+  font-family: inherit;
+  font-size: 0.95rem;
+  transition: all var(--transition-fast);
+}
+.form-input:focus, .form-textarea:focus, .form-select:focus {
+  outline: none;
+  border-color: var(--accent-cyan);
+  box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.2);
+}
+
+.form-textarea {
+  min-height: 130px;
+  resize: vertical;
+}
+
+/* --------------------------------------------------------------------------
+   Modal Window
+   -------------------------------------------------------------------------- */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(4, 6, 12, 0.85);
+  backdrop-filter: blur(16px);
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  opacity: 0;
+  visibility: hidden;
+  transition: all var(--transition-normal);
+}
+.modal-overlay.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.modal-dialog {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-glow);
+  border-radius: var(--radius-xl);
+  max-width: 800px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: var(--shadow-lg), var(--shadow-glow);
+  position: relative;
+  transform: translateY(30px) scale(0.97);
+  transition: all var(--transition-normal);
+}
+.modal-overlay.active .modal-dialog {
+  transform: translateY(0) scale(1);
+}
+
+.modal-header {
+  padding: 24px 30px;
+  border-bottom: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.modal-title {
+  font-size: 1.45rem;
+  font-weight: 800;
+}
+.modal-close-btn {
+  background: none;
+  border: none;
+  font-size: 1.75rem;
+  color: var(--text-muted);
+  cursor: pointer;
+  line-height: 1;
+}
+.modal-close-btn:hover {
+  color: var(--text-primary);
+}
+
+.modal-content-body {
+  padding: 30px;
+  line-height: 1.8;
+}
+
+/* --------------------------------------------------------------------------
+   Footer
+   -------------------------------------------------------------------------- */
+.footer {
+  background: var(--bg-secondary);
+  border-top: 1px solid var(--border-subtle);
+  padding: 60px 0 30px 0;
+  margin-top: 80px;
+}
+
+.footer-top {
+  display: grid;
+  grid-template-columns: 1.8fr repeat(3, 1fr);
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.footer-brand-desc {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.7;
+  max-width: 360px;
+  margin-top: 14px;
+}
+
+.footer-heading {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 18px;
+  color: var(--text-primary);
+}
+
+.footer-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.footer-link {
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color var(--transition-fast);
+}
+.footer-link:hover {
+  color: var(--accent-cyan);
+}
+
+.footer-bottom {
+  padding-top: 30px;
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--text-muted);
+  font-size: 0.875rem;
+}
+
+/* --------------------------------------------------------------------------
+   Responsive Breakpoints
+   -------------------------------------------------------------------------- */
+@media (max-width: 1024px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+  .hero-visual {
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  .counters-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+  .arch-flow-diagram {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .footer-top {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --nav-height: 70px;
+  }
+  section {
+    padding: 64px 0;
+  }
+  .nav-links {
+    position: fixed;
+    top: var(--nav-height);
+    left: 0;
+    width: 100%;
+    background: var(--bg-secondary);
+    border-bottom: 1px solid var(--border-subtle);
+    padding: 24px;
+    flex-direction: column;
+    gap: 16px;
+    transform: translateY(-120%);
+    transition: transform var(--transition-normal);
+    box-shadow: var(--shadow-lg);
+  }
+  .nav-links.active {
+    transform: translateY(0);
+  }
+  .mobile-nav-toggle {
+    display: block;
+  }
+  .counters-grid {
+    grid-template-columns: 1fr;
+  }
+  .arch-flow-diagram {
+    grid-template-columns: 1fr;
+  }
+  .footer-top {
+    grid-template-columns: 1fr;
+  }
+  .footer-bottom {
+    flex-direction: column;
+    gap: 14px;
+    text-align: center;
+  }
+  .stat-badge-1, .stat-badge-2 {
+    display: none;
+  }
+}
+
+</style>
+  
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+</head>
+<body>
+
+  <!-- Ambient Glow Backgrounds -->
+  <div class="ambient-glow-1"></div>
+  <div class="ambient-glow-2"></div>
+  <div class="ambient-glow-3"></div>
+
+  <!-- Sticky Glass Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="nav-brand">
+        <div class="brand-icon">⚡</div>
+        <div class="brand-text">
+          <span class="brand-name">AlKadasi <span class="text-gradient">Soft</span></span>
+          <span class="brand-tag">Oracle & AI Architect</span>
+        </div>
+      </a>
+
+      <!-- Navigation Links -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active" data-i18n="nav_home">الرئيسة</a></li>
+        <li><a href="#capabilities" class="nav-link" data-i18n="nav_capabilities">الكفاءات والتقنيات</a></li>
+        <li><a href="#projects" class="nav-link" data-i18n="nav_projects">الأنظمة والمشاريع</a></li>
+        <li><a href="#architecture" class="nav-link" data-i18n="nav_architecture">المعمارية المؤسسية</a></li>
+        <li><a href="#services" class="nav-link" data-i18n="nav_services">الخدمات</a></li>
+        <li><a href="#contact" class="nav-link" data-i18n="nav_contact">تواصل معنا</a></li>
+      </ul>
+
+      <!-- Action Controls -->
+      <div class="nav-actions">
+        <!-- Language Switcher -->
+        <button class="lang-toggle-btn" id="langToggleBtn" title="تغيير اللغة / Change Language">
+          <span id="langBtnText">English</span>
+        </button>
+
+        <!-- Theme Switcher -->
+        <button class="theme-toggle-btn" id="themeToggleBtn" title="تبديل النمط / Toggle Theme">
+          <span id="themeIcon">☀️</span>
+        </button>
+
+        <!-- Direct APEX Portal Link -->
+        <a href="/ords/" target="_blank" class="btn btn-outline-cyan btn-sm" data-i18n="nav_apex_portal">بوابة APEX ↗</a>
+
+        <!-- CTA Button -->
+        <a href="#contact" class="btn btn-primary btn-sm" data-i18n="nav_cta">طلب استشارة</a>
+
+        <!-- Mobile Nav Hamburger -->
+        <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Open navigation menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section" id="home">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-badge-container">
+          <div class="hero-badge">
+            <span class="pulse-dot"></span>
+            <span data-i18n="hero_badge">مهندس حلول Oracle APEX المؤسسية ودمج الذكاء الاصطناعي</span>
+          </div>
+        </div>
+
+        <h1 class="hero-title">
+          <span data-i18n="hero_title_prefix">نبني أنظمة برمجية</span><br>
+          <span class="text-gradient" data-i18n="hero_title_highlight">مؤسسية فائقة الأمان والقوة</span><br>
+          <span class="text-gradient-cyan" id="typingText">Oracle APEX 24.x</span>
+        </h1>
+
+        <p class="hero-subtitle" data-i18n="hero_subtitle">
+          خبير رائد في هندسة وتطوير أنظمة الـ ERP الكبرى، أتمتة الأعمال، تأمين قواعد بيانات Oracle، وبناء منصات الذكاء الاصطناعي متعددة الوكلاء المتكاملة مع تطبيقات المؤسسات.
+        </p>
+
+        <div class="hero-ctas">
+          <a href="#projects" class="btn btn-primary btn-lg" data-i18n="hero_btn_projects">
+            <span>استكشف سابقة الأعمال</span>
+            <span>⚡</span>
+          </a>
+          <a href="#contact" class="btn btn-secondary btn-lg" data-i18n="hero_btn_contact">
+            <span>تواصل مع المطور</span>
+            <span>💬</span>
+          </a>
+        </div>
+
+        <!-- Tech Strip -->
+        <div class="hero-tech-strip">
+          <span class="hero-tech-label" data-i18n="hero_tech_title">التقنيات الأساسية:</span>
+          <span class="tech-pill">Oracle APEX 24.x</span>
+          <span class="tech-pill">Oracle DB 19c/23c</span>
+          <span class="tech-pill">PL/SQL Packages</span>
+          <span class="tech-pill">VPD & RLS Security</span>
+          <span class="tech-pill">Universal Theme CSS</span>
+          <span class="tech-pill">ORDS & REST APIs</span>
+          <span class="tech-pill">Multi-Agent AI</span>
+        </div>
+      </div>
+
+      <!-- Hero Visual Terminal Card -->
+      <div class="hero-visual">
+        <div class="floating-stat-badge stat-badge-1">
+          <div class="stat-icon cyan">🛡️</div>
+          <div class="stat-info">
+            <div class="stat-num">100%</div>
+            <div class="stat-lbl" data-i18n="stat_security">أمان VPD ومطابقة المعايير</div>
+          </div>
+        </div>
+
+        <div class="floating-stat-badge stat-badge-2">
+          <div class="stat-icon gold">🚀</div>
+          <div class="stat-info">
+            <div class="stat-num">+20</div>
+            <div class="stat-lbl" data-i18n="stat_systems">أنظمة مؤسسية منجزة</div>
+          </div>
+        </div>
+
+        <div class="terminal-glass-card">
+          <div class="terminal-header">
+            <div class="terminal-dots">
+              <span class="t-dot t-red"></span>
+              <span class="t-dot t-yellow"></span>
+              <span class="t-dot t-green"></span>
+            </div>
+            <span class="terminal-title">alkadasi_core_architecture.sql</span>
+            <span style="font-size:0.75rem; color:var(--accent-emerald);">● CONNECTED</span>
+          </div>
+          <div class="terminal-body">
+            <div class="terminal-line">
+              <span class="t-prompt">SQL&gt;</span>
+              <span class="t-cmd"><span class="t-keyword">CREATE OR REPLACE PACKAGE BODY</span> PKG_ENTERPRISE_ERP <span class="t-keyword">AS</span></span>
+            </div>
+            <div class="terminal-line">
+              <span class="t-prompt">&nbsp;&nbsp;</span>
+              <span class="t-keyword">PROCEDURE</span> init_tenant_context(p_tenant_id <span class="t-keyword">IN</span> NUMBER) <span class="t-keyword">IS</span>
+            </div>
+            <div class="terminal-line">
+              <span class="t-prompt">&nbsp;&nbsp;</span>
+              <span class="t-keyword">BEGIN</span>
+            </div>
+            <div class="terminal-line">
+              <span class="t-prompt">&nbsp;&nbsp;&nbsp;&nbsp;</span>
+              <span class="t-comment">-- Banking-grade Virtual Private Database (VPD) Isolation</span>
+            </div>
+            <div class="terminal-line">
+              <span class="t-prompt">&nbsp;&nbsp;&nbsp;&nbsp;</span>
+              DBMS_SESSION.SET_CONTEXT(<span class="t-string">'ALKADASI_CTX'</span>, <span class="t-string">'BRANCH_ID'</span>, p_tenant_id);
+            </div>
+            <div class="terminal-line">
+              <span class="t-prompt">&nbsp;&nbsp;&nbsp;&nbsp;</span>
+              <span class="t-comment">-- Fast ORDS REST Hook for AlKadasi AI Intelligence Center</span>
+            </div>
+            <div class="terminal-line">
+              <span class="t-prompt">&nbsp;&nbsp;&nbsp;&nbsp;</span>
+              PKG_AI_ROUTER.DISPATCH_AGENT_EVALUATION(p_tenant_id);
+            </div>
+            <div class="terminal-line">
+              <span class="t-prompt">&nbsp;&nbsp;</span>
+              <span class="t-keyword">END</span> init_tenant_context;
+            </div>
+            <div class="terminal-line">
+              <span class="t-prompt">SQL&gt;</span>
+              <span class="t-cmd">EXECUTE PKG_ENTERPRISE_ERP.init_tenant_context(101);</span>
+            </div>
+            <div class="terminal-line">
+              <span class="t-output">✔ PL/SQL procedure successfully completed.</span>
+            </div>
+            <div class="terminal-line">
+              <span class="t-output">✔ Tenant #101 Isolated. Oracle APEX 24.x Session Active.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Live Counters Section -->
+  <section class="counters-section">
+    <div class="container">
+      <div class="counters-grid">
+        <div class="counter-card">
+          <div class="counter-number text-gradient" data-target="10" data-suffix="+">0</div>
+          <div class="counter-label" data-i18n="counter_years">سنوات خبرة في Oracle</div>
+        </div>
+        <div class="counter-card">
+          <div class="counter-number text-gradient-cyan" data-target="20" data-suffix="+">0</div>
+          <div class="counter-label" data-i18n="counter_apps">نظام ERP ومؤسسي مكتمل</div>
+        </div>
+        <div class="counter-card">
+          <div class="counter-number text-gradient-gold" data-target="50" data-suffix="M+">0</div>
+          <div class="counter-label" data-i18n="counter_records">سجل بيانات معالج بسلاسة</div>
+        </div>
+        <div class="counter-card">
+          <div class="counter-number text-gradient" data-target="100" data-suffix="%">0</div>
+          <div class="counter-label" data-i18n="counter_satisfaction">نسبة استقرار وموثوقية الأنظمة</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Capabilities Section -->
+  <section id="capabilities">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge" data-i18n="cap_badge">القدرات التقنية الجوهرية</span>
+        <h2 class="section-title" data-i18n="cap_title">كفاءات رائدة في بيئة أوراكل السحابية والمؤسسية</h2>
+        <p class="section-subtitle" data-i18n="cap_subtitle">نجمع بين القوة المتوارثة لقواعد بيانات أوراكل وسرعة تطوير Oracle APEX مع أحدث تقنيات الذكاء الاصطناعي.</p>
+      </div>
+
+      <div class="capabilities-grid">
+        <!-- Capability 1 -->
+        <div class="capability-card">
+          <div class="capability-icon-wrap">⚡</div>
+          <h3 class="capability-title" data-i18n="cap1_title">هندسة واجهات وتطبيقات Oracle APEX</h3>
+          <p class="capability-desc" data-i18n="cap1_desc">
+            تطوير تطبيقات فائقة السرعة والاستجابة، تخصيص Universal Theme عبر CSS/JS المتقدم، وتصميم تقارير تفاعلية (Interactive Grids/Reports) ونماذج معقدة.
+          </p>
+          <ul class="capability-list">
+            <li class="capability-item">
+              <svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
+              <span data-i18n="cap1_item1">تصميم واجهات معاصرة وشاشات تفاعلية ديناميكية</span>
+            </li>
+            <li class="capability-item">
+              <svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
+              <span data-i18n="cap1_item2">تخصيص كامل لـ Universal Theme و CSS مخصص</span>
+            </li>
+            <li class="capability-item">
+              <svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
+              <span data-i18n="cap1_item3">تطوير إضافات Plugins و Dynamic Actions متقدمة</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Capability 2 -->
+        <div class="capability-card">
+          <div class="capability-icon-wrap">💾</div>
+          <h3 class="capability-title" data-i18n="cap2_title">معمارية قواعد بيانات أوراكل و PL/SQL</h3>
+          <p class="capability-desc" data-i18n="cap2_desc">
+            تصميم المخططات العلاقية المعقدة، كتابة حزم (Packages) وإجراءات مخزنة فائقة الأداء، وضبط استعلامات SQL ومعالجة ملايين السجلات (Tuning & AWR).
+          </p>
+          <ul class="capability-list">
+            <li class="capability-item">
+              <svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
+              <span data-i18n="cap2_item1">بناء حزم PL/SQL ضخمة لمنطق الأعمال الداخلي</span>
+            </li>
+            <li class="capability-item">
+              <svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
+              <span data-i18n="cap2_item2">ضبط وتحسين أداء الاستعلامات وفهارس Oracle Text</span>
+            </li>
+            <li class="capability-item">
+              <svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
+              <span data-i18n="cap2_item3">تقسيم الجداول (Partitioning) وإدارة التخزين BLOB</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Capability 3 -->
+        <div class="capability-card">
+          <div class="capability-icon-wrap">🔒</div>
+          <h3 class="capability-title" data-i18n="cap3_title">الأمان المؤسسي والـ Multi-Tenancy (VPD)</h3>
+          <p class="capability-desc" data-i18n="cap3_desc">
+            تطبيق معايير الأمان البنكي عبر سياسات الأمان الافتراضية (Virtual Private Database - VPD) لعزل بيانات الفروع والشركات، وإدارة الصلاحيات الدقيقة (RBAC).
+          </p>
+          <ul class="capability-list">
+            <li class="capability-item">
+              <svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
+              <span data-i18n="cap3_item1">عزل كامل لبيانات الشركات المتعددة عبر VPD</span>
+            </li>
+            <li class="capability-item">
+              <svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
+              <span data-i18n="cap3_item2">مصفوفات صلاحيات أمنية دقيقة (Roles & Permissions)</span>
+            </li>
+            <li class="capability-item">
+              <svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
+              <span data-i18n="cap3_item3">سجل تدقيق شامل (Audit Trail) لجميع الحركات الحساسة</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Capability 4 -->
+        <div class="capability-card">
+          <div class="capability-icon-wrap">🤖</div>
+          <h3 class="capability-title" data-i18n="cap4_title">دمج الذكاء الاصطناعي وخدمات REST APIs</h3>
+          <p class="capability-desc" data-i18n="cap4_desc">
+            ربط بيئات أوراكل و APEX مع وكلاء الذكاء الاصطناعي الحديثة عبر Oracle REST Data Services (ORDS)، خوادم FastAPI، وبنوك المعرفة المتجهية (Vector DBs).
+          </p>
+          <ul class="capability-list">
+            <li class="capability-item">
+              <svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
+              <span data-i18n="cap4_item1">بناء واجهات REST APIs متوافقة كلياً مع APEX</span>
+            </li>
+            <li class="capability-item">
+              <svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
+              <span data-i18n="cap4_item2">تطوير أنظمة Multi-Agent ذكية لمراقبة القرارات</span>
+            </li>
+            <li class="capability-item">
+              <svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
+              <span data-i18n="cap4_item3">تضمين الذكاء الاصطناعي في نماذج الأعمال اليومية</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Major Projects Showcase -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge" data-i18n="proj_badge">معرض الأعمال والأنظمة</span>
+        <h2 class="section-title" data-i18n="proj_title">أنظمة عملاقة تعمل في بيئات الإنتاج الحقيقية</h2>
+        <p class="section-subtitle" data-i18n="proj_subtitle">نماذج من الأنظمة المؤسسية التي تم تصميمها وتطويرها ونشرها بنجاح.</p>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="projects-filter-bar">
+        <button class="filter-btn active" data-filter="all" data-i18n="filter_all">كافة الأنظمة</button>
+        <button class="filter-btn" data-filter="apex-erp" data-i18n="filter_apex">أنظمة Oracle APEX & ERP</button>
+        <button class="filter-btn" data-filter="ai-tech" data-i18n="filter_ai">الذكاء الاصطناعي Multi-Agent</button>
+        <button class="filter-btn" data-filter="db-security" data-i18n="filter_sec">الأمان وقواعد البيانات</button>
+      </div>
+
+      <!-- Projects Grid -->
+      <div class="projects-grid">
+        <!-- Project 1: ERPSmartCore & University ERP -->
+        <div class="project-card" data-category="apex-erp">
+          <div class="project-preview-header">
+            <div class="project-visual-pattern" style="background: radial-gradient(circle, #1e3a8a 0%, #0f172a 100%);">
+              <span style="font-size: 4.5rem;">🎓</span>
+            </div>
+            <span class="project-badge-tag">ENTERPRISE ERP</span>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title" data-i18n="proj1_title">نظام ERPSmartCore & ERP University</h3>
+            <p class="project-desc" data-i18n="proj1_desc">
+              نظام تخطيط موارد مؤسسات ضخم مصمم للجامعات والمؤسسات التعليمية الكبرى؛ يشمل الشؤون الأكاديمية، الفوترة، إدارة الطلاب، ثيمات CSS مخصصة، وعزل الفروع بتقنية VPD.
+            </p>
+            <div class="project-tech-tags">
+              <span class="project-tech-tag">Oracle APEX 24.x</span>
+              <span class="project-tech-tag">VPD Multi-Branch</span>
+              <span class="project-tech-tag">Custom CSS Theme</span>
+              <span class="project-tech-tag">PL/SQL Packages</span>
+            </div>
+          </div>
+          <div class="project-card-footer">
+            <button class="project-link-btn" data-project-id="proj1" data-i18n="proj_btn_details">عرض التفاصيل المعمارية ←</button>
+          </div>
+        </div>
+
+        <!-- Project 2: AlKadasi AI Intelligence Center -->
+        <div class="project-card" data-category="ai-tech">
+          <div class="project-preview-header">
+            <div class="project-visual-pattern" style="background: radial-gradient(circle, #4338ca 0%, #0f172a 100%);">
+              <span style="font-size: 4.5rem;">🤖</span>
+            </div>
+            <span class="project-badge-tag">AI MULTI-AGENT</span>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title" data-i18n="proj2_title">AlKadasi AI Intelligence Center</h3>
+            <p class="project-desc" data-i18n="proj2_desc">
+              منصة ذكاء اصطناعي مؤتمتة متعددة الوكلاء (10 Autonomous Agents) تراقب وتقيم وتوصي بأحدث تقنيات الذكاء الاصطناعي مع واجهة REST API متوافقة مع Oracle APEX.
+            </p>
+            <div class="project-tech-tags">
+              <span class="project-tech-tag">FastAPI REST</span>
+              <span class="project-tech-tag">10 Autonomous Agents</span>
+              <span class="project-tech-tag">Qdrant Vector DB</span>
+              <span class="project-tech-tag">APEX JSON Feed</span>
+            </div>
+          </div>
+          <div class="project-card-footer">
+            <button class="project-link-btn" data-project-id="proj2" data-i18n="proj_btn_details">عرض التفاصيل المعمارية ←</button>
+          </div>
+        </div>
+
+        <!-- Project 3: Archive Management System -->
+        <div class="project-card" data-category="db-security">
+          <div class="project-preview-header">
+            <div class="project-visual-pattern" style="background: radial-gradient(circle, #065f46 0%, #0f172a 100%);">
+              <span style="font-size: 4.5rem;">📁</span>
+            </div>
+            <span class="project-badge-tag">ECM ARCHIVING</span>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title" data-i18n="proj3_title">Archive Management & ECM System</h3>
+            <p class="project-desc" data-i18n="proj3_desc">
+              نظام أرشفة إلكتروني مؤسسي متكامل مبني بالكامل داخل Oracle Database مع 14 صفحة APEX، بحث نصي كامل بأوراكل Text، دورة حياة المستندات وسجل تدقيق تفصيلي.
+            </p>
+            <div class="project-tech-tags">
+              <span class="project-tech-tag">Oracle Text OCR</span>
+              <span class="project-tech-tag">BLOB In-DB Storage</span>
+              <span class="project-tech-tag">Lifecycle Workflows</span>
+              <span class="project-tech-tag">Audit Trail Log</span>
+            </div>
+          </div>
+          <div class="project-card-footer">
+            <button class="project-link-btn" data-project-id="proj3" data-i18n="proj_btn_details">عرض التفاصيل المعمارية ←</button>
+          </div>
+        </div>
+
+        <!-- Project 4: Dental Clinic ERP -->
+        <div class="project-card" data-category="apex-erp">
+          <div class="project-preview-header">
+            <div class="project-visual-pattern" style="background: radial-gradient(circle, #0e7490 0%, #0f172a 100%);">
+              <span style="font-size: 4.5rem;">🏥</span>
+            </div>
+            <span class="project-badge-tag">HEALTHCARE ERP</span>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title" data-i18n="proj4_title">Dental Clinic & Healthcare ERP</h3>
+            <p class="project-desc" data-i18n="proj4_desc">
+              نظام متكامل لإدارة المراكز الطبية وعيادات الأسنان يشمل السجلات الإلكترونية، المخططات السنية، مواعيد الأطباء، الفواتير، ومتابعة العلاجات.
+            </p>
+            <div class="project-tech-tags">
+              <span class="project-tech-tag">Interactive Dental Chart</span>
+              <span class="project-tech-tag">Appointments Queue</span>
+              <span class="project-tech-tag">Insurance Billing</span>
+            </div>
+          </div>
+          <div class="project-card-footer">
+            <button class="project-link-btn" data-project-id="proj4" data-i18n="proj_btn_details">عرض التفاصيل المعمارية ←</button>
+          </div>
+        </div>
+
+        <!-- Project 5: Advertising ERP -->
+        <div class="project-card" data-category="apex-erp">
+          <div class="project-preview-header">
+            <div class="project-visual-pattern" style="background: radial-gradient(circle, #9a3412 0%, #0f172a 100%);">
+              <span style="font-size: 4.5rem;">📊</span>
+            </div>
+            <span class="project-badge-tag">MEDIA ERP</span>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title" data-i18n="proj5_title">Advertising & Media ERP</h3>
+            <p class="project-desc" data-i18n="proj5_desc">
+              حل مؤسسي لشركات الدعاية والإعلان لإدارة الحملات التسويقية، جدولة شاشات ولوحات الإعلانات الخارجية، وإدارة العقود والمدفوعات.
+            </p>
+            <div class="project-tech-tags">
+              <span class="project-tech-tag">Billboard Matrix Scheduler</span>
+              <span class="project-tech-tag">Contract Lifecycle</span>
+              <span class="project-tech-tag">Revenue Analytics</span>
+            </div>
+          </div>
+          <div class="project-card-footer">
+            <button class="project-link-btn" data-project-id="proj5" data-i18n="proj_btn_details">عرض التفاصيل المعمارية ←</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Architecture Visualizer Section -->
+  <section class="architecture-section" id="architecture">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge" data-i18n="arch_badge">التكامل والمعمارية التقنية</span>
+        <h2 class="section-title" data-i18n="arch_title">معمارية مؤسسية ثلاثية الطبقات فائقة الموثوقية</h2>
+        <p class="section-subtitle" data-i18n="arch_subtitle">تكامل سلس بين طبقة العرض والواجهات، وطبقة الأعمال والأمان، ونواة البيانات والذكاء الاصطناعي.</p>
+      </div>
+
+      <div class="architecture-box">
+        <div class="arch-flow-diagram">
+          <!-- Node 1 -->
+          <div class="arch-node">
+            <div class="arch-icon">💻</div>
+            <span class="arch-node-tag">TIER 1: PRESENTATION</span>
+            <h4 class="arch-node-title" data-i18n="arch_node1_title">واجهات المستخدم الحديثة</h4>
+            <p class="arch-node-desc" data-i18n="arch_node1_desc">
+              صفحات Oracle APEX سريعة الاستجابة، Universal Theme معدل، وتطبيقات ويب حديثة.
+            </p>
+          </div>
+
+          <!-- Node 2 -->
+          <div class="arch-node">
+            <div class="arch-icon">🌐</div>
+            <span class="arch-node-tag">TIER 2: API & GATEWAY</span>
+            <h4 class="arch-node-title" data-i18n="arch_node2_title">بوابة الربط و REST Services</h4>
+            <p class="arch-node-desc" data-i18n="arch_node2_desc">
+              خوادم ORDS و FastAPI للتبادل اللحظي للبيانات المشفرة JSON ومصادقة OAUTH2.
+            </p>
+          </div>
+
+          <!-- Node 3 -->
+          <div class="arch-node">
+            <div class="arch-icon">🛡️</div>
+            <span class="arch-node-tag">TIER 3: LOGIC & SECURITY</span>
+            <h4 class="arch-node-title" data-i18n="arch_node3_title">طبقة المنطق والأمان (VPD)</h4>
+            <p class="arch-node-desc" data-i18n="arch_node3_desc">
+              حزم PL/SQL وسياسات أمان Virtual Private Database لعزل الفروع متعددة المستأجرين.
+            </p>
+          </div>
+
+          <!-- Node 4 -->
+          <div class="arch-node">
+            <div class="arch-icon">🧠</div>
+            <span class="arch-node-tag">TIER 4: CORE & AI</span>
+            <h4 class="arch-node-title" data-i18n="arch_node4_title">قواعد البيانات ونواة الذكاء الاصطناعي</h4>
+            <p class="arch-node-desc" data-i18n="arch_node4_desc">
+              Oracle Database 19c/23c مع معالجة المتجهات (AI Vector Search) ووكلاء الذكاء الاصطناعي.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge" data-i18n="serv_badge">خدماتنا المؤسسية</span>
+        <h2 class="section-title" data-i18n="serv_title">حلول استشارية وتطويرية مخصصة لأعمالك</h2>
+        <p class="section-subtitle" data-i18n="serv_subtitle">نساعد الشركات والمؤسسات على تحويل عملياتها المعقدة إلى أنظمة رقمية سريعة وموثوقة.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-num">01</div>
+          <h3 class="service-title" data-i18n="serv1_title">تطوير أنظمة ERP مخصصة</h3>
+          <p class="service-desc" data-i18n="serv1_desc">
+            بناء وتفصيل حلول تخطيط موارد المؤسسات وفق الاحتياجات الدقيقة لمنشأتك، مع ربط كافة الأقسام المالية والإدارية واللوجستية في لوحة تحكم واحدة.
+          </p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-num">02</div>
+          <h3 class="service-title" data-i18n="serv2_title">تحديث وترقية تطبيقات Oracle APEX</h3>
+          <p class="service-desc" data-i18n="serv2_desc">
+            إعادة هيكلة واجهات وتطبيقات APEX القديمة ونقلها إلى أحدث الإصدارات مع تطبيق واجهات عصرية (Modern UX/UI) تدعم كافة الأجهزة.
+          </p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-num">03</div>
+          <h3 class="service-title" data-i18n="serv3_title">فحص وضبط أداء قواعد البيانات (Performance Tuning)</h3>
+          <p class="service-desc" data-i18n="serv3_desc">
+            تحليل استعلامات SQL البطيئة، إعادة تصميم الفهارس، قراءة تقارير AWR، وتحسين استهلاك الذاكرة والمعالج لتسريع الاستجابة بأضعاف مضاعفة.
+          </p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-num">04</div>
+          <h3 class="service-title" data-i18n="serv4_title">دمج الذكاء الاصطناعي مع أنظمة المؤسسات</h3>
+          <p class="service-desc" data-i18n="serv4_desc">
+            إضافة قدرات الذكاء الاصطناعي التوليدي، معالجة اللغة الطبيعية، والتحليل التنبؤي للبيانات مباشرة داخل واجهات وتطبيقات Oracle APEX.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Consultation Section -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge" data-i18n="contact_badge">بدء التعاون</span>
+        <h2 class="section-title" data-i18n="contact_title">هل لديك مشروع أو تحتاج استشارة متخصصة؟</h2>
+        <p class="section-subtitle" data-i18n="contact_subtitle">تواصل معنا مباشرة لنناقش متطلبات نظامك ونحدد أفضل الحلول المعمارية والتقنية لتنفيذه.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Direct Contact Channels -->
+        <div class="contact-info-card">
+          <h3 style="font-size: 1.35rem; font-weight: 800;" data-i18n="contact_direct_title">قنوات التواصل المباشرة:</h3>
+
+          <!-- WhatsApp Channel -->
+          <a href="https://api.whatsapp.com/send?phone=967770000000&text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20AlKadasi%20Soft%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20Oracle%20APEX" target="_blank" class="contact-channel" rel="noopener">
+            <div class="channel-icon wa">💬</div>
+            <div class="channel-text">
+              <span class="channel-title" data-i18n="channel_wa_title">واتساب مباشر للمطور</span>
+              <span class="channel-val">محادثة فورية (WhatsApp Direct)</span>
+            </div>
+          </a>
+
+          <!-- Email Channel -->
+          <a href="mailto:alkadasisoft@gmail.com" class="contact-channel">
+            <div class="channel-icon mail">✉️</div>
+            <div class="channel-text">
+              <span class="channel-title" data-i18n="channel_mail_title">البريد الإلكتروني المباشر</span>
+              <span class="channel-val">alkadasisoft@gmail.com</span>
+            </div>
+          </a>
+
+          <!-- Wix Web Site Channel -->
+          <a href="https://alkadasise.wixsite.com/alkadasisoft" target="_blank" class="contact-channel" rel="noopener">
+            <div class="channel-icon web">🌐</div>
+            <div class="channel-text">
+              <span class="channel-title" data-i18n="channel_web_title">موقع الخدمات الحالي</span>
+              <span class="channel-val">alkadasise.wixsite.com/alkadasisoft</span>
+            </div>
+          </a>
+        </div>
+
+        <!-- Interactive Contact Form -->
+        <div class="contact-form-card">
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="userName" class="form-label" data-i18n="form_name">الاسم الكامل</label>
+              <input type="text" id="userName" class="form-input" required data-i18n-ph="form_name_ph" placeholder="اكتب اسمك الكريم">
+            </div>
+
+            <div class="form-group">
+              <label for="userEmail" class="form-label" data-i18n="form_email">البريد الإلكتروني</label>
+              <input type="email" id="userEmail" class="form-input" required data-i18n-ph="form_email_ph" placeholder="example@domain.com">
+            </div>
+
+            <div class="form-group">
+              <label for="projectType" class="form-label" data-i18n="form_type">نوع الاستشارة أو المشروع</label>
+              <select id="projectType" class="form-select">
+                <option value="erp" data-i18n="form_type_erp">تطوير نظام ERP متكامل</option>
+                <option value="apex" data-i18n="form_type_apex">تطوير أو ترقية تطبيق Oracle APEX</option>
+                <option value="tuning" data-i18n="form_type_tuning">ضبط أداء واستشارات أوراكل (DB Tuning)</option>
+                <option value="ai" data-i18n="form_type_ai">دمج حلول الذكاء الاصطناعي</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="userMessage" class="form-label" data-i18n="form_msg">تفاصيل المشروع أو الاستفسار</label>
+              <textarea id="userMessage" class="form-textarea" required data-i18n-ph="form_msg_ph" placeholder="اشرح لنا باختصار طبيعة النظام المطلوب أو المشكلة التقنية..."></textarea>
+            </div>
+
+            <div style="display:flex; flex-wrap:wrap; gap:12px; margin-top:10px;">
+              <button type="submit" class="btn btn-primary" style="flex:1;" data-i18n="form_submit">
+                <span>إرسال عبر الواتساب فوراً</span>
+                <span>💬</span>
+              </button>
+              <button type="button" id="emailSubmitBtn" class="btn btn-secondary" style="flex:1;" data-i18n="form_submit_mail">
+                <span>إرسال عبر البريد الإلكتروني</span>
+                <span>✉️</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Project Architecture Modal Window -->
+  <div class="modal-overlay" id="projectModal" aria-hidden="true" role="dialog">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 class="modal-title" id="modalTitle">تفاصيل النظام المعمارية</h3>
+        <button class="modal-close-btn" id="modalCloseBtn" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-content-body" id="modalContent">
+        <!-- Injected dynamically via script.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <a href="#home" class="nav-brand" style="margin-bottom: 16px;">
+            <div class="brand-icon">⚡</div>
+            <div class="brand-text">
+              <span class="brand-name">AlKadasi <span class="text-gradient">Soft</span></span>
+              <span class="brand-tag">Oracle & AI Architect</span>
+            </div>
+          </a>
+          <p class="footer-brand-desc" data-i18n="footer_desc">
+            الريادة في هندسة وتطوير أنظمة Oracle APEX والحلول المؤسسية المتقدمة وتقنيات الذكاء الاصطناعي.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-heading" data-i18n="footer_quick_links">روابط سريعة</h4>
+          <ul class="footer-list">
+            <li><a href="#home" class="footer-link" data-i18n="nav_home">الرئيسة</a></li>
+            <li><a href="#capabilities" class="footer-link" data-i18n="nav_capabilities">الكفاءات والتقنيات</a></li>
+            <li><a href="#projects" class="footer-link" data-i18n="nav_projects">الأنظمة والمشاريع</a></li>
+            <li><a href="#architecture" class="footer-link" data-i18n="nav_architecture">المعمارية المؤسسية</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading" data-i18n="footer_services">خدماتنا</h4>
+          <ul class="footer-list">
+            <li><a href="#services" class="footer-link">Enterprise ERP Solutions</a></li>
+            <li><a href="#services" class="footer-link">Oracle APEX Modernization</a></li>
+            <li><a href="#services" class="footer-link">PL/SQL & DB Tuning</a></li>
+            <li><a href="#services" class="footer-link">Multi-Agent AI Integration</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading" data-i18n="footer_contact_info">معلومات الاتصال</h4>
+          <ul class="footer-list">
+            <li><span style="color:var(--text-secondary);">📧 alkadasisoft@gmail.com</span></li>
+            <li><span style="color:var(--text-secondary);">🌐 alkadasise.wixsite.com</span></li>
+            <li><span style="color:var(--accent-emerald);">● متاح للمشاريع والاستشارات</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p data-i18n="footer_rights">جميع الحقوق محفوظة © 2026 AlKadasi Soft. تم التطوير بأعلى معايير الجودة المؤسسية.</p>
+        <div style="display:flex; gap:16px;">
+          <a href="#home" class="footer-link">↑ العودة للأعلى</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Javascript -->
+  <script>
+/**
+ * AlKadasi Soft - Interactive Portfolio Engine
+ * Author: AlKadasi Soft (Oracle APEX & AI Enterprise Architect)
+ * Features: Bilingual (AR/EN), Theme Switcher, Project Filter & Modal, Stat Counters, WhatsApp Dispatch
+ */
+
+// --------------------------------------------------------------------------
+// 1. Bilingual Translations Dictionary (Arabic & English)
+// --------------------------------------------------------------------------
+const translations = {
+  ar: {
+    // Navigation
+    nav_home: "الرئيسة",
+    nav_about: "عن الخبير",
+    nav_capabilities: "الكفاءات والتقنيات",
+    nav_projects: "الأنظمة والمشاريع",
+    nav_architecture: "المعمارية المؤسسية",
+    nav_services: "الخدمات",
+    nav_contact: "تواصل معنا",
+    nav_apex_portal: "بوابة APEX ↗",
+    nav_cta: "طلب استشارة",
+
+    // Hero Section
+    hero_badge: "مهندس حلول Oracle APEX المؤسسية ودمج الذكاء الاصطناعي",
+    hero_title_prefix: "نبني أنظمة برمجية",
+    hero_title_highlight: "مؤسسية فائقة الأمان والقوة",
+    hero_title_suffix: "بتقنيات أوراكل والذكاء الاصطناعي",
+    hero_subtitle: "خبير رائد في هندسة وتطوير أنظمة الـ ERP الكبرى، أتمتة الأعمال، تأمين قواعد بيانات Oracle، وبناء منصات الذكاء الاصطناعي متعددة الوكلاء المتكاملة مع تطبيقات المؤسسات.",
+    hero_btn_projects: "استكشف سابقة الأعمال",
+    hero_btn_contact: "تواصل مع المطور",
+    hero_tech_title: "التقنيات الأساسية:",
+    stat_experience: "سنوات خبرة متقدمة",
+    stat_systems: "أنظمة مؤسسية منجزة",
+    stat_security: "أمان VPD ومطابقة المعايير",
+    stat_agents: "وكلاء ذكاء اصطناعي مدمجين",
+
+    // Counters
+    counter_years: "سنوات خبرة في Oracle",
+    counter_apps: "نظام ERP ومؤسسي مكتمل",
+    counter_records: "سجل بيانات معالج بسلاسة",
+    counter_satisfaction: "نسبة استقرار وموثوقية الأنظمة",
+
+    // Capabilities Section
+    cap_badge: "القدرات التقنية الجوهرية",
+    cap_title: "كفاءات رائدة في بيئة أوراكل السحابية والمؤسسية",
+    cap_subtitle: "نجمع بين القوة المتوارثة لقواعد بيانات أوراكل وسرعة تطوير Oracle APEX مع أحدث تقنيات الذكاء الاصطناعي.",
+    cap1_title: "هندسة واجهات وتطبيقات Oracle APEX",
+    cap1_desc: "تطوير تطبيقات فائقة السرعة والاستجابة، تخصيص Universal Theme عبر CSS/JS المتقدم، وتصميم تقارير تفاعلية (Interactive Grids/Reports) ونماذج معقدة.",
+    cap1_item1: "تصميم واجهات معاصرة وشاشات تفاعلية ديناميكية",
+    cap1_item2: "تخصيص كامل لـ Universal Theme و CSS مخصص",
+    cap1_item3: "تطوير إضافات Plugins و Dynamic Actions متقدمة",
+
+    cap2_title: "معمارية قواعد بيانات أوراكل و PL/SQL",
+    cap2_desc: "تصميم المخططات العلاقية المعقدة، كتابة حزم (Packages) وإجراءات مخزنة فائقة الأداء، وضبط استعلامات SQL ومعالجة ملايين السجلات (Tuning & AWR).",
+    cap2_item1: "بناء حزم PL/SQL ضخمة لمنطق الأعمال الداخلي",
+    cap2_item2: "ضبط وتحسين أداء الاستعلامات وفهارس Oracle Text",
+    cap2_item3: "تقسيم الجداول (Partitioning) وإدارة التخزين BLOB",
+
+    cap3_title: "الأمان المؤسسي والـ Multi-Tenancy (VPD)",
+    cap3_desc: "تطبيق معايير الأمان البنكي عبر سياسات الأمان الافتراضية (Virtual Private Database - VPD) لعزل بيانات الفروع والشركات، وإدارة الصلاحيات الدقيقة (RBAC).",
+    cap3_item1: "عزل كامل لبيانات الشركات المتعددة عبر VPD",
+    cap3_item2: "مصفوفات صلاحيات أمنية دقيقة (Roles & Permissions)",
+    cap3_item3: "سجل تدقيق شامل (Audit Trail) لجميع الحركات الحساسة",
+
+    cap4_title: "دمج الذكاء الاصطناعي وخدمات REST APIs",
+    cap4_desc: "ربط بيئات أوراكل و APEX مع وكلاء الذكاء الاصطناعي الحديثة عبر Oracle REST Data Services (ORDS)، خوادم FastAPI، وبنوك المعرفة المتجهية (Vector DBs).",
+    cap4_item1: "بناء واجهات REST APIs متوافقة كلياً مع APEX",
+    cap4_item2: "تطوير أنظمة Multi-Agent ذكية لمراقبة القرارات",
+    cap4_item3: "تضمين الذكاء الاصطناعي في نماذج الأعمال اليومية",
+
+    // Projects Section
+    proj_badge: "معرض الأعمال والأنظمة",
+    proj_title: "أنظمة عملاقة تعمل في بيئات الإنتاج الحقيقية",
+    proj_subtitle: "نماذج من الأنظمة المؤسسية التي تم تصميمها وتطويرها ونشرها بنجاح.",
+    filter_all: "كافة الأنظمة",
+    filter_apex: "أنظمة Oracle APEX & ERP",
+    filter_ai: "الذكاء الاصطناعي Multi-Agent",
+    filter_sec: "الأمان وقواعد البيانات",
+
+    proj1_title: "نظام ERPSmartCore & ERP University",
+    proj1_desc: "نظام تخطيط موارد مؤسسات ضخم مصمم للجامعات والمؤسسات التعليمية الكبرى؛ يشمل الشؤون الأكاديمية، الفوترة، إدارة الطلاب، ثيمات CSS مخصصة، وعزل الفروع بتقنية VPD.",
+    
+    proj2_title: "AlKadasi AI Intelligence Center",
+    proj2_desc: "منصة ذكاء اصطناعي مؤتمتة متعددة الوكلاء (10 Autonomous Agents) تراقب وتقيم وتوصي بأحدث تقنيات الذكاء الاصطناعي مع واجهة REST API متوافقة مع Oracle APEX.",
+
+    proj3_title: "Archive Management & ECM System",
+    proj3_desc: "نظام أرشفة إلكتروني مؤسسي متكامل مبني بالكامل داخل Oracle Database مع 14 صفحة APEX، بحث نصي كامل بأوراكل Text، دورة حياة المستندات وسجل تدقيق تفصيلي.",
+
+    proj4_title: "Dental Clinic & Healthcare ERP",
+    proj4_desc: "نظام متكامل لإدارة المراكز الطبية وعيادات الأسنان يشمل السجلات الإلكترونية، المخططات السنية، مواعيد الأطباء، الفواتير، ومتابعة العلاجات.",
+
+    proj5_title: "Advertising & Media ERP",
+    proj5_desc: "حل مؤسسي لشركات الدعاية والإعلان لإدارة الحملات التسويقية، جدولة شاشات ولوحات الإعلانات الخارجية، وإدارة العقود والمدفوعات.",
+
+    proj_btn_details: "عرض التفاصيل المعمارية ←",
+
+    // Architecture Visualizer Section
+    arch_badge: "التكامل والمعمارية التقنية",
+    arch_title: "معمارية مؤسسية ثلاثية الطبقات فائقة الموثوقية",
+    arch_subtitle: "تكامل سلس بين طبقة العرض والواجهات، وطبقة الأعمال والأمان، ونواة البيانات والذكاء الاصطناعي.",
+    arch_node1_title: "واجهات المستخدم الحديثة",
+    arch_node1_desc: "صفحات Oracle APEX سريعة الاستجابة، Universal Theme معدل، وتطبيقات ويب حديثة.",
+    arch_node2_title: "بوابة الربط و REST Services",
+    arch_node2_desc: "خوادم ORDS و FastAPI للتبادل اللحظي للبيانات المشفرة JSON ومصادقة OAUTH2.",
+    arch_node3_title: "طبقة المنطق والأمان (VPD)",
+    arch_node3_desc: "حزم PL/SQL وسياسات أمان Virtual Private Database لعزل الفروع متعددة المستأجرين.",
+    arch_node4_title: "قواعد البيانات ونواة الذكاء الاصطناعي",
+    arch_node4_desc: "Oracle Database 19c/23c مع معالجة المتجهات (AI Vector Search) ووكلاء الذكاء الاصطناعي.",
+
+    // Services Section
+    serv_badge: "خدماتنا المؤسسية",
+    serv_title: "حلول استشارية وتطويرية مخصصة لأعمالك",
+    serv_subtitle: "نساعد الشركات والمؤسسات على تحويل عملياتها المعقدة إلى أنظمة رقمية سريعة وموثوقة.",
+    serv1_title: "تطوير أنظمة ERP مخصصة",
+    serv1_desc: "بناء وتفصيل حلول تخطيط موارد المؤسسات وفق الاحتياجات الدقيقة لمنشأتك، مع ربط كافة الأقسام المالية والإدارية واللوجستية في لوحة تحكم واحدة.",
+    serv2_title: "تحديث وترقية تطبيقات Oracle APEX",
+    serv2_desc: "إعادة هيكلة واجهات وتطبيقات APEX القديمة ونقلها إلى أحدث الإصدارات مع تطبيق واجهات عصرية (Modern UX/UI) تدعم كافة الأجهزة.",
+    serv3_title: "فحص وضبط أداء قواعد البيانات (Performance Tuning)",
+    serv3_desc: "تحليل استعلامات SQL البطيئة، إعادة تصميم الفهارس، قراءة تقارير AWR، وتحسين استهلاك الذاكرة والمعالج لتسريع الاستجابة بأضعاف مضاعفة.",
+    serv4_title: "دمج الذكاء الاصطناعي مع أنظمة المؤسسات",
+    serv4_desc: "إضافة قدرات الذكاء الاصطناعي التوليدي، معالجة اللغة الطبيعية، والتحليل التنبؤي للبيانات مباشرة داخل واجهات وتطبيقات Oracle APEX.",
+
+    // Contact Section
+    contact_badge: "بدء التعاون",
+    contact_title: "هل لديك مشروع أو تحتاج استشارة متخصصة؟",
+    contact_subtitle: "تواصل معنا مباشرة لنناقش متطلبات نظامك ونحدد أفضل الحلول المعمارية والتقنية لتنفيذه.",
+    contact_direct_title: "قنوات التواصل المباشرة:",
+    channel_wa_title: "واتساب مباشر للمطور",
+    channel_mail_title: "البريد الإلكتروني المباشر",
+    channel_web_title: "موقع الخدمات الحالي",
+    form_name: "الاسم الكامل",
+    form_name_ph: "اكتب اسمك الكريم",
+    form_email: "البريد الإلكتروني",
+    form_email_ph: "example@domain.com",
+    form_type: "نوع الاستشارة أو المشروع",
+    form_type_erp: "تطوير نظام ERP متكامل",
+    form_type_apex: "تطوير أو ترقية تطبيق Oracle APEX",
+    form_type_tuning: "ضبط أداء واستشارات أوراكل (DB Tuning)",
+    form_type_ai: "دمج حلول الذكاء الاصطناعي",
+    form_msg: "تفاصيل المشروع أو الاستفسار",
+    form_msg_ph: "اشرح لنا باختصار طبيعة النظام المطلوب أو المشكلة التقنية...",
+    form_submit: "إرسال عبر الواتساب فوراً",
+    form_submit_mail: "إرسال عبر البريد الإلكتروني",
+
+    // Footer
+    footer_desc: "الريادة في هندسة وتطوير أنظمة Oracle APEX والحلول المؤسسية المتقدمة وتقنيات الذكاء الاصطناعي.",
+    footer_quick_links: "روابط سريعة",
+    footer_services: "خدماتنا",
+    footer_contact_info: "معلومات الاتصال",
+    footer_rights: "جميع الحقوق محفوظة © 2026 AlKadasi Soft. تم التطوير بأعلى معايير الجودة المؤسسية."
+  },
+
+  en: {
+    // Navigation
+    nav_home: "Home",
+    nav_about: "About Expert",
+    nav_capabilities: "Capabilities & Tech",
+    nav_projects: "Enterprise Systems",
+    nav_architecture: "Enterprise Architecture",
+    nav_services: "Services",
+    nav_contact: "Contact Us",
+    nav_apex_portal: "APEX Portal ↗",
+    nav_cta: "Consultation",
+
+    // Hero Section
+    hero_badge: "Senior Oracle APEX Enterprise Architect & AI Specialist",
+    hero_title_prefix: "Engineering Secure,",
+    hero_title_highlight: "High-Performance Enterprise",
+    hero_title_suffix: "Software with Oracle & AI",
+    hero_subtitle: "Leading specialist in architecting and delivering mission-critical ERP solutions, corporate workflow automation, Oracle database hardening (VPD), and building multi-agent AI ecosystems integrated with enterprise systems.",
+    hero_btn_projects: "Explore Portfolio",
+    hero_btn_contact: "Contact Developer",
+    hero_tech_title: "Core Stack:",
+    stat_experience: "Years Enterprise Experience",
+    stat_systems: "Production Systems Deployed",
+    stat_security: "VPD Security & Compliance",
+    stat_agents: "Integrated AI Agents",
+
+    // Counters
+    counter_years: "Years of Oracle Mastery",
+    counter_apps: "Enterprise & ERP Systems",
+    counter_records: "Records Processed Flawlessly",
+    counter_satisfaction: "System Stability & Uptime",
+
+    // Capabilities Section
+    cap_badge: "Core Technical Pillars",
+    cap_title: "Proven Excellence in Oracle Cloud & Enterprise Ecosystems",
+    cap_subtitle: "Fusing the battle-tested resilience of Oracle Databases with rapid APEX development and next-generation AI agents.",
+    cap1_title: "Oracle APEX Enterprise Engineering",
+    cap1_desc: "Crafting ultra-responsive applications, deep Universal Theme customization with tailored CSS/JS, and building sophisticated Interactive Grids/Reports and master-detail forms.",
+    cap1_item1: "Modern aesthetic UI and dynamic interactive pages",
+    cap1_item2: "Full Universal Theme engineering & bespoke CSS",
+    cap1_item3: "Custom plugins & sophisticated Dynamic Actions",
+
+    cap2_title: "Oracle Database Architecture & PL/SQL",
+    cap2_desc: "Designing intricate relational schemas, mission-critical PL/SQL packages, stored procedures, sub-second query performance tuning (AWR), and massive data handling.",
+    cap2_item1: "Large-scale PL/SQL packages for core business logic",
+    cap2_item2: "Query tuning, execution plans & Oracle Text indexes",
+    cap2_item3: "Table partitioning, LOB/BLOB handling & architecture",
+
+    cap3_title: "Enterprise Multi-Tenancy & VPD Hardening",
+    cap3_desc: "Enforcing banking-grade Virtual Private Database (VPD) security policies to isolate branch/tenant data seamlessly, backed by fine-grained RBAC permission matrices.",
+    cap3_item1: "Rock-solid multi-tenant isolation via VPD policies",
+    cap3_item2: "Granular RBAC role and permission matrix engineering",
+    cap3_item3: "Comprehensive tamper-proof audit trails for all events",
+
+    cap4_title: "Enterprise AI & RESTful Microservices",
+    cap4_desc: "Connecting Oracle APEX with autonomous AI agents and modern frameworks through ORDS, FastAPI endpoints, vector search databases, and Docker pipelines.",
+    cap4_item1: "High-throughput APEX-compatible JSON REST endpoints",
+    cap4_item2: "Multi-agent autonomous intelligence architectures",
+    cap4_item3: "Practical GenAI injection into daily corporate workflows",
+
+    // Projects Section
+    proj_badge: "Proven Solutions Portfolio",
+    proj_title: "Battle-Tested Systems Powering Real Organizations",
+    proj_subtitle: "A showcase of enterprise-grade architectures designed, built, and deployed to production.",
+    filter_all: "All Systems",
+    filter_apex: "Oracle APEX & ERP",
+    filter_ai: "AI Multi-Agent Center",
+    filter_sec: "Security & Database",
+
+    proj1_title: "ERPSmartCore & University ERP",
+    proj1_desc: "A massive, full-lifecycle ERP platform designed for universities and educational institutions. Covers student admissions, grading, financials, HR, custom responsive themes, and VPD branch security.",
+
+    proj2_title: "AlKadasi AI Intelligence Center",
+    proj2_desc: "A production-ready Multi-Agent AI Platform (10 Autonomous Agents) that monitors, evaluates, and ranks AI technologies, offering Oracle APEX-compatible JSON REST endpoints and vector embeddings.",
+
+    proj3_title: "Archive Management & ECM System",
+    proj3_desc: "An enterprise document archiving system built 100% inside Oracle Database with 14 APEX pages, Oracle Text full-text search, multi-stage approval workflows, and immutable audit logs.",
+
+    proj4_title: "Dental Clinic & Healthcare ERP",
+    proj4_desc: "Complete medical ERP solution for healthcare facilities and dental clinics featuring electronic patient charts, doctor appointment scheduling, billing, and clinical procedure tracking.",
+
+    proj5_title: "Advertising & Media ERP",
+    proj5_desc: "Enterprise operations software for outdoor billboard networks and media agencies, streamlining campaign management, digital screen slots, invoicing, and contract renewals.",
+
+    proj_btn_details: "View Architecture Details →",
+
+    // Architecture Visualizer Section
+    arch_badge: "Enterprise System Blueprint",
+    arch_title: "Three-Tier Highly Resilient Architecture",
+    arch_subtitle: "Seamless synergy between modern presentation layers, secure transactional logic, and autonomous intelligence pipelines.",
+    arch_node1_title: "Modern Client Interfaces",
+    arch_node1_desc: "Responsive Oracle APEX 24.x Universal Theme pages, custom CSS frameworks, and executive dashboards.",
+    arch_node2_title: "ORDS & REST Integration",
+    arch_node2_desc: "Encrypted microservices, FastAPI gateways, and real-time JSON web credentials with OAuth2.",
+    arch_node3_title: "Logic & Security Tier (VPD)",
+    arch_node3_desc: "Battle-tested PL/SQL packages, Row-Level Security (RLS/VPD) multi-tenant scoping, and audit layers.",
+    arch_node4_title: "Oracle DB Core & AI Engine",
+    arch_node4_desc: "Oracle Database 19c/23c, AI Vector Search, automated data retention, and multi-agent AI processors.",
+
+    // Services Section
+    serv_badge: "Enterprise Offerings",
+    serv_title: "Tailored Solutions & High-Impact Consulting",
+    serv_subtitle: "Empowering organizations to transform complex operational bottlenecks into lightning-fast digital assets.",
+    serv1_title: "Custom Enterprise ERP Development",
+    serv1_desc: "End-to-end development of bespoke ERP systems tailored to your exact organizational structure, unifying finance, HR, inventory, and operations into one command center.",
+    serv2_title: "Oracle APEX Modernization & Redesign",
+    serv2_desc: "Overhauling legacy APEX or Oracle Forms applications into state-of-the-art web apps with modern glassmorphic UI, responsive layouts, and lightning-fast user experiences.",
+    serv3_title: "Database Performance Tuning & Optimization",
+    serv3_desc: "In-depth AWR analysis, slow query refactoring, index restructuring, and memory optimization to boost transactional throughput by up to 10x.",
+    serv4_title: "Enterprise AI & Autonomous Agent Integration",
+    serv4_desc: "Embedding generative AI, intelligent search, and autonomous multi-agent pipelines directly into your operational Oracle workflows.",
+
+    // Contact Section
+    contact_badge: "Initiate Collaboration",
+    contact_title: "Have a Project or Require Senior Oracle Consultation?",
+    contact_subtitle: "Get in touch directly to discuss your system requirements, architecture feasibility, or deployment roadmap.",
+    contact_direct_title: "Direct Channels:",
+    channel_wa_title: "Direct WhatsApp with Developer",
+    channel_mail_title: "Direct Professional Email",
+    channel_web_title: "Current Web Portal",
+    form_name: "Full Name",
+    form_name_ph: "Your Name",
+    form_email: "Business Email",
+    form_email_ph: "example@domain.com",
+    form_type: "Project or Consultation Type",
+    form_type_erp: "Complete Custom ERP System",
+    form_type_apex: "Oracle APEX Development or Upgrade",
+    form_type_tuning: "Oracle Database Tuning & Security",
+    form_type_ai: "Enterprise AI Integration",
+    form_msg: "Project Details or Inquiry",
+    form_msg_ph: "Briefly outline your project requirements, scope, or technical challenge...",
+    form_submit: "Send via WhatsApp Immediately",
+    form_submit_mail: "Send via Business Email",
+
+    // Footer
+    footer_desc: "Setting the benchmark in Oracle APEX engineering, enterprise architecture, database hardening, and AI multi-agent integration.",
+    footer_quick_links: "Quick Navigation",
+    footer_services: "Capabilities",
+    footer_contact_info: "Direct Contact",
+    footer_rights: "All rights reserved © 2026 AlKadasi Soft. Engineered to enterprise standards."
+  }
+};
+
+// Detailed architectural data for modal views
+const projectDetails = {
+  proj1: {
+    titleAr: "نظام ERPSmartCore & ERP University",
+    titleEn: "ERPSmartCore & University ERP Platform",
+    tagAr: "Oracle APEX 24.x • PL/SQL • VPD Security",
+    tagEn: "Oracle APEX 24.x • PL/SQL • VPD Security",
+    descAr: `
+      <h3>نظرة عامة على النظام:</h3>
+      <p>نظام تخطيط موارد مؤسسات متكامل مصمم خصيصاً للمؤسسات الأكاديمية والجامعات الكبرى، يغطي دورة العمل التعليمية والمالية والإدارية بالكامل.</p>
+      
+      <h4>المعمارية التقنية والمكونات:</h4>
+      <ul>
+        <li><strong>أمان الفروع (Virtual Private Database - VPD):</strong> عزل كامل لبيانات الكليات والفروع من خلال سياسات RLS وقيد تلقائي لسياق الجلسة (SYS_CONTEXT).</li>
+        <li><strong>تخصيص Universal Theme:</strong> ثيم CSS عالي الأناقة صُمم خصيصاً (erp_university_theme.css) لدعم الوضعين الليلي والنهاري وتجاوب كامل مع الشاشات.</li>
+        <li><strong>بوابة الطالب والأستاذ:</strong> شاشات تسجيل مقررات، جداول دراسية، رصد درجات لحظي، وسداد رسوم إلكتروني.</li>
+        <li><strong>مصفوفة الصلاحيات:</strong> مصفوفة متقدمة من الأدوار والصلاحيات (Admin, Dean, Instructor, Registrar, Accountant, Student).</li>
+      </ul>
+
+      <h4>أهم المقاييس المنجزة:</h4>
+      <p>معالجة سجلات أكثر من 25,000 طالب، أكثر من 120 شاشة تفاعلية، وسرعة استجابة للصفحات تقل عن 0.4 ثانية بفضل تحسين استعلامات SQL.</p>
+    `,
+    descEn: `
+      <h3>System Overview:</h3>
+      <p>A comprehensive Academic & Administrative ERP tailored for high-enrollment universities and educational institutions, managing the end-to-end student lifecycle, financials, and staff.</p>
+
+      <h4>Technical Architecture & Highlights:</h4>
+      <ul>
+        <li><strong>Branch Security (Virtual Private Database - VPD):</strong> Complete multi-branch isolation via database-level RLS policies mapped to application session contexts.</li>
+        <li><strong>Universal Theme Engineering:</strong> Custom bespoke CSS framework (erp_university_theme.css) providing ultra-crisp aesthetics, dark/light adaptation, and mobile responsiveness.</li>
+        <li><strong>Student & Faculty Portals:</strong> Course registration, dynamic grade entry, lecture schedules, and electronic fee collection.</li>
+        <li><strong>Enterprise RBAC Matrix:</strong> Multi-tiered permissions covering academic deans, department heads, registrars, and bursars.</li>
+      </ul>
+
+      <h4>Impact & Performance:</h4>
+      <p>Engineered to handle 25,000+ active students across 120+ interactive APEX pages, sustaining sub-400ms page load times through meticulous query tuning.</p>
+    `
+  },
+
+  proj2: {
+    titleAr: "منصة AlKadasi AI Intelligence Center",
+    titleEn: "AlKadasi AI Intelligence Center",
+    tagAr: "Multi-Agent AI • FastAPI • Python • Qdrant • Docker",
+    tagEn: "Multi-Agent AI • FastAPI • Python • Qdrant • Docker",
+    descAr: `
+      <h3>نظرة عامة على المنصة:</h3>
+      <p>منصة ذكاء اصطناعي مؤتمتة تعتمد على شبكة من 10 وكلاء ذاتيي التصرف (Autonomous Agents) لجمع وتحليل وتقييم نماذج الذكاء الاصطناعي وتقديم التوصيات الذكية.</p>
+
+      <h4>المعمارية والترابط مع Oracle APEX:</h4>
+      <ul>
+        <li><strong>10 وكلاء متخصصين:</strong> (News, Models, Pricing, Research Papers, Frameworks, GitHub, MCP, Evaluation, Recommendation, Router).</li>
+        <li><strong>واجهة REST API متوافقة مع APEX:</strong> تم بناء مخرجات JSON خصيصاً لتتغذى منها شاشات وتقارير Oracle APEX مباشرة عبر Web Credentials.</li>
+        <li><strong>بنوك بيانات متجهة وتخزين مؤقت:</strong> ربط مع Qdrant لحفظ التضمينات المتجهية و Redis للاستجابة فائقة السرعة.</li>
+        <li><strong>لوحات تحكم متطورة:</strong> شاشات تفاعلية عبر Streamlit و APEX Dashboard لمراقبة أداء الوكلاء والتقارير الأسبوعية المؤتمتة.</li>
+      </ul>
+    `,
+    descEn: `
+      <h3>Platform Overview:</h3>
+      <p>A multi-agent AI intelligence platform driven by 10 specialized autonomous agents that continuously track, evaluate, rank, and recommend emerging AI technologies.</p>
+
+      <h4>Architecture & Oracle APEX Synergy:</h4>
+      <ul>
+        <li><strong>10 Autonomous Specialists:</strong> Dedicated agents for News, Models, Token Pricing, Papers, MCP Servers, Evaluation, and Routing.</li>
+        <li><strong>APEX-Ready REST API:</strong> FastAPI endpoints delivering structured JSON engineered specifically for Oracle APEX REST Data Sources.</li>
+        <li><strong>Vector Database & Caching:</strong> Integrated with Qdrant vector store and Redis caching for instant retrieval and fallbacks.</li>
+        <li><strong>Operational Dashboards:</strong> Comprehensive Streamlit visual analytics alongside APEX monitoring views.</li>
+      </ul>
+    `
+  },
+
+  proj3: {
+    titleAr: "نظام إدارة الوثائق والأرشفة الإلكترونية (Archive ECM)",
+    titleEn: "Archive Management & ECM System",
+    tagAr: "Oracle 19c/23c • PL/SQL Packages • Oracle Text • APEX",
+    tagEn: "Oracle 19c/23c • PL/SQL Packages • Oracle Text • APEX",
+    descAr: `
+      <h3>نظرة عامة على النظام:</h3>
+      <p>نظام أرشفة إلكتروني وحفظ وثائق مؤسسي مبني بالكامل داخل قاعدة بيانات Oracle ومصمم لربط واجهات Oracle APEX مع أداء فائق في التخزين والبحث.</p>
+
+      <h4>المعمارية والمميزات الفنية:</h4>
+      <ul>
+        <li><strong>دورة حياة المستند الكاملة:</strong> (مسودة → تقديم → قيد المراجعة → معتمد → مرفوض → مؤرشف → ملغي).</li>
+        <li><strong>تخزين محلي آمن 100%:</strong> حفظ الملفات والمستندات كـ BLOBs داخل قاعدة البيانات مع حماية التشفير وبدون الحاجة لمستودعات خارجية.</li>
+        <li><strong>بحث نصي فائق السرعة (Oracle Text):</strong> فهرسة الكلمات الدلالية ونصوص الـ OCR والملخصات لتمكين البحث الفوري في ملايين الوثائق.</li>
+        <li><strong>إصدارات المستندات التلقائية (Versioning):</strong> تتبع التعديلات وحفظ النسخ السابقة ومنع التعديل المتزامن الخاطئ (Optimistic Locking).</li>
+      </ul>
+    `,
+    descEn: `
+      <h3>System Overview:</h3>
+      <p>A high-security Enterprise Content Management (ECM) and Document Archiving System designed natively inside Oracle Database with 14 customized APEX pages.</p>
+
+      <h4>Technical Architecture & Features:</h4>
+      <ul>
+        <li><strong>Rigorous Document Lifecycle:</strong> Managed state machine (Draft → Submitted → Under Review → Approved → Rejected → Archived).</li>
+        <li><strong>Native In-Database Storage:</strong> Documents secured as encrypted BLOBs with complete isolation and zero external file-storage dependencies.</li>
+        <li><strong>Oracle Text (CONTEXT) Indexing:</strong> High-speed full-text search across titles, descriptions, tags, and OCR extracted texts.</li>
+        <li><strong>Automated Version Control & Audit:</strong> Row-level versioning, optimistic locking (ROW_VERSION_ID), and immutable audit logs.</li>
+      </ul>
+    `
+  },
+
+  proj4: {
+    titleAr: "نظام إدارة العيادات والمراكز الطبية (Dental & Healthcare ERP)",
+    titleEn: "Dental Clinic & Healthcare ERP",
+    tagAr: "Oracle APEX • Medical Records • Billing • Scheduling",
+    tagEn: "Oracle APEX • Medical Records • Billing • Scheduling",
+    descAr: `
+      <h3>نظرة عامة على النظام:</h3>
+      <p>حل متكامل لإدارة المراكز الطبية وعيادات الأسنان، يربط السجلات الطبية للمرضى مع العيادات والمختبرات والمحاسبة.</p>
+
+      <h4>المميزات الفنية:</h4>
+      <ul>
+        <li><strong>المخطط السني الرقمي التفاعلي (Interactive Dental Chart):</strong> واجهة تفاعلية لرسم وتوثيق علاجات الأسنان والإجراءات الطبية.</li>
+        <li><strong>إدارة المواعيد والانتظار:</strong> تقويم ذكي لجدولة مواعيد الأطباء وتقليل وقت انتظار المرضى.</li>
+        <li><strong>الفوترة والتأمين:</strong> إدارة الفواتير والمدفوعات والمطالبات التأمينية بدقة وسهولة.</li>
+      </ul>
+    `,
+    descEn: `
+      <h3>System Overview:</h3>
+      <p>A modern healthcare management suite designed for multi-doctor clinics and dental surgery centers, integrating patient care with billing and operations.</p>
+
+      <h4>Key Highlights:</h4>
+      <ul>
+        <li><strong>Interactive Dental Charting:</strong> Custom visual canvas for charting dental procedures, tooth conditions, and treatment plans.</li>
+        <li><strong>Smart Appointment Scheduling:</strong> Multi-practitioner calendar with appointment reminders and queue management.</li>
+        <li><strong>Billing & Insurance Claims:</strong> Streamlined invoicing, installment plans, and insurance coverage verification.</li>
+      </ul>
+    `
+  },
+
+  proj5: {
+    titleAr: "نظام إدارة شركات الدعاية والإعلان (Advertising ERP)",
+    titleEn: "Advertising & Media ERP",
+    tagAr: "Oracle APEX • Billboard Scheduling • Contracts • Finance",
+    tagEn: "Oracle APEX • Billboard Scheduling • Contracts • Finance",
+    descAr: `
+      <h3>نظرة عامة على النظام:</h3>
+      <p>نظام متخصص لإدارة أصول الإعلانات الخارجية واللوحات الإلكترونية، وحملات العملاء التسويقية، ومتابعة العقود والتحصيلات.</p>
+
+      <h4>المميزات الفنية:</h4>
+      <ul>
+        <li><strong>جدولة مساحات اللوحات والشاشات:</strong> تقويم تفاعلي يوضح حالة كل لوحة (شاغرة، محجوزة، قيد الصيانة).</li>
+        <li><strong>إدارة العقود والأقساط:</strong> توليد العقود الرقمية ومتابعة استحقاق الدفعات والتنبيهات التلقائية.</li>
+        <li><strong>تقارير الأرباح والإشغال:</strong> لوحات تحكم بيانية توضح نسب إشغال الأصول الإعلانية والعائد المالي لكل موقع.</li>
+      </ul>
+    `,
+    descEn: `
+      <h3>System Overview:</h3>
+      <p>A specialized ERP engineered for outdoor media companies and advertising agencies managing billboard networks, digital hoardings, and client campaigns.</p>
+
+      <h4>Key Highlights:</h4>
+      <ul>
+        <li><strong>Visual Asset Slot Booking:</strong> Interactive matrix scheduler indicating available, booked, and maintenance slots.</li>
+        <li><strong>Contract Lifecycle & Invoicing:</strong> Automated billing milestones, renewal alerts, and payment collections.</li>
+        <li><strong>Occupancy & Yield Analytics:</strong> Real-time financial dashboards measuring billboard ROI and location performance.</li>
+      </ul>
+    `
+  }
+};
+
+// --------------------------------------------------------------------------
+// 2. Application State & Controller
+// --------------------------------------------------------------------------
+const AppState = {
+  currentLang: localStorage.getItem('alkadasi_lang') || 'ar',
+  currentTheme: localStorage.getItem('alkadasi_theme') || 'dark',
+
+  init() {
+    this.applyTheme(this.currentTheme);
+    this.applyLanguage(this.currentLang);
+    this.setupEventListeners();
+    this.setupIntersectionObservers();
+    this.setupTypingEffect();
+  },
+
+  applyTheme(theme) {
+    this.currentTheme = theme;
+    document.documentElement.setAttribute('data-theme', theme);
+    localStorage.setItem('alkadasi_theme', theme);
+
+    const themeIcon = document.getElementById('themeIcon');
+    if (themeIcon) {
+      themeIcon.textContent = theme === 'dark' ? '☀️' : '🌙';
+    }
+  },
+
+  toggleTheme() {
+    const nextTheme = this.currentTheme === 'dark' ? 'light' : 'dark';
+    this.applyTheme(nextTheme);
+  },
+
+  applyLanguage(lang) {
+    this.currentLang = lang;
+    const isAr = lang === 'ar';
+    document.documentElement.setAttribute('lang', lang);
+    document.documentElement.setAttribute('dir', isAr ? 'rtl' : 'ltr');
+    document.body.setAttribute('dir', isAr ? 'rtl' : 'ltr');
+    localStorage.setItem('alkadasi_lang', lang);
+
+    // Update Text Elements with data-i18n
+    const elements = document.querySelectorAll('[data-i18n]');
+    elements.forEach(el => {
+      const key = el.getAttribute('data-i18n');
+      if (translations[lang] && translations[lang][key]) {
+        el.textContent = translations[lang][key];
+      }
+    });
+
+    // Update Placeholders with data-i18n-ph
+    const phElements = document.querySelectorAll('[data-i18n-ph]');
+    phElements.forEach(el => {
+      const key = el.getAttribute('data-i18n-ph');
+      if (translations[lang] && translations[lang][key]) {
+        el.setAttribute('placeholder', translations[lang][key]);
+      }
+    });
+
+    // Update Lang Toggle Button Label
+    const langBtnText = document.getElementById('langBtnText');
+    if (langBtnText) {
+      langBtnText.textContent = isAr ? 'English' : 'العربية';
+    }
+  },
+
+  toggleLanguage() {
+    const nextLang = this.currentLang === 'ar' ? 'en' : 'ar';
+    this.applyLanguage(nextLang);
+  },
+
+  setupEventListeners() {
+    // Theme toggle
+    const themeBtn = document.getElementById('themeToggleBtn');
+    if (themeBtn) {
+      themeBtn.addEventListener('click', () => this.toggleTheme());
+    }
+
+    // Language toggle
+    const langBtn = document.getElementById('langToggleBtn');
+    if (langBtn) {
+      langBtn.addEventListener('click', () => this.toggleLanguage());
+    }
+
+    // Mobile nav toggle
+    const mobileNavBtn = document.getElementById('mobileNavToggle');
+    const navLinks = document.getElementById('navLinks');
+    if (mobileNavBtn && navLinks) {
+      mobileNavBtn.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+      });
+      // Close menu on nav-link click
+      navLinks.querySelectorAll('.nav-link').forEach(link => {
+        link.addEventListener('click', () => navLinks.classList.remove('active'));
+      });
+    }
+
+    // Sticky Navbar on Scroll
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 50) {
+        navbar?.classList.add('scrolled');
+      } else {
+        navbar?.classList.remove('scrolled');
+      }
+      this.updateActiveNav();
+    });
+
+    // Project Filter Buttons
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const projectCards = document.querySelectorAll('.project-card');
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        const filterValue = btn.getAttribute('data-filter');
+        projectCards.forEach(card => {
+          const category = card.getAttribute('data-category');
+          if (filterValue === 'all' || category === filterValue) {
+            card.style.display = 'flex';
+            setTimeout(() => { card.style.opacity = '1'; card.style.transform = 'translateY(0)'; }, 50);
+          } else {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(15px)';
+            setTimeout(() => { card.style.display = 'none'; }, 250);
+          }
+        });
+      });
+    });
+
+    // Project Details Modal
+    const modal = document.getElementById('projectModal');
+    const modalCloseBtn = document.getElementById('modalCloseBtn');
+    const detailButtons = document.querySelectorAll('[data-project-id]');
+
+    detailButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const projectId = btn.getAttribute('data-project-id');
+        this.openProjectModal(projectId);
+      });
+    });
+
+    if (modalCloseBtn) {
+      modalCloseBtn.addEventListener('click', () => this.closeProjectModal());
+    }
+    if (modal) {
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) this.closeProjectModal();
+      });
+    }
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') this.closeProjectModal();
+    });
+
+    // Contact Form - WhatsApp & Email Dispatch
+    const contactForm = document.getElementById('contactForm');
+    if (contactForm) {
+      contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        this.handleContactSubmit();
+      });
+    }
+
+    const emailSubmitBtn = document.getElementById('emailSubmitBtn');
+    if (emailSubmitBtn) {
+      emailSubmitBtn.addEventListener('click', () => {
+        this.handleEmailSubmit();
+      });
+    }
+  },
+
+  openProjectModal(projectId) {
+    const data = projectDetails[projectId];
+    if (!data) return;
+
+    const isAr = this.currentLang === 'ar';
+    const modal = document.getElementById('projectModal');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalContent = document.getElementById('modalContent');
+
+    if (modalTitle) modalTitle.textContent = isAr ? data.titleAr : data.titleEn;
+    if (modalContent) modalContent.innerHTML = isAr ? data.descAr : data.descEn;
+
+    modal?.classList.add('active');
+    document.body.style.overflow = 'hidden';
+  },
+
+  closeProjectModal() {
+    const modal = document.getElementById('projectModal');
+    modal?.classList.remove('active');
+    document.body.style.overflow = '';
+  },
+
+  updateActiveNav() {
+    const sections = document.querySelectorAll('section[id]');
+    const scrollY = window.pageYOffset;
+
+    sections.forEach(current => {
+      const sectionHeight = current.offsetHeight;
+      const sectionTop = current.offsetTop - 120;
+      const sectionId = current.getAttribute('id');
+      const navLink = document.querySelector(`.nav-links a[href*="${sectionId}"]`);
+
+      if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
+        navLink?.classList.add('active');
+      } else {
+        navLink?.classList.remove('active');
+      }
+    });
+  },
+
+  setupIntersectionObservers() {
+    // Number Counters
+    const counterElements = document.querySelectorAll('.counter-number');
+    const counterObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const target = entry.target;
+          const targetNumber = parseInt(target.getAttribute('data-target'), 10);
+          const suffix = target.getAttribute('data-suffix') || '';
+          this.animateNumber(target, targetNumber, suffix);
+          observer.unobserve(target);
+        }
+      });
+    }, { threshold: 0.5 });
+
+    counterElements.forEach(el => counterObserver.observe(el));
+  },
+
+  animateNumber(element, target, suffix) {
+    let start = 0;
+    const duration = 1800;
+    const stepTime = 25;
+    const steps = duration / stepTime;
+    const increment = target / steps;
+
+    const timer = setInterval(() => {
+      start += increment;
+      if (start >= target) {
+        element.textContent = target.toLocaleString() + suffix;
+        clearInterval(timer);
+      } else {
+        element.textContent = Math.floor(start).toLocaleString() + suffix;
+      }
+    }, stepTime);
+  },
+
+  setupTypingEffect() {
+    const typingElement = document.getElementById('typingText');
+    if (!typingElement) return;
+
+    const words = [
+      "Oracle APEX 24.x",
+      "Enterprise ERP Systems",
+      "PL/SQL & High-Performance DB",
+      "Multi-Agent AI Intelligence",
+      "Banking-Grade VPD Security"
+    ];
+
+    let wordIndex = 0;
+    let charIndex = 0;
+    let isDeleting = false;
+
+    const type = () => {
+      const currentWord = words[wordIndex];
+      if (isDeleting) {
+        typingElement.textContent = currentWord.substring(0, charIndex - 1);
+        charIndex--;
+      } else {
+        typingElement.textContent = currentWord.substring(0, charIndex + 1);
+        charIndex++;
+      }
+
+      let speed = isDeleting ? 40 : 90;
+
+      if (!isDeleting && charIndex === currentWord.length) {
+        speed = 2000; // Pause at full word
+        isDeleting = true;
+      } else if (isDeleting && charIndex === 0) {
+        isDeleting = false;
+        wordIndex = (wordIndex + 1) % words.length;
+        speed = 400;
+      }
+
+      setTimeout(type, speed);
+    };
+
+    type();
+  },
+
+  handleContactSubmit() {
+    const name = document.getElementById('userName')?.value.trim();
+    const email = document.getElementById('userEmail')?.value.trim();
+    const typeSelect = document.getElementById('projectType');
+    const typeText = typeSelect?.options[typeSelect.selectedIndex]?.text || '';
+    const message = document.getElementById('userMessage')?.value.trim();
+
+    if (!name || !message) {
+      alert(this.currentLang === 'ar' ? 'يرجى كتابة الاسم والرسالة أولاً' : 'Please provide your name and message.');
+      return;
+    }
+
+    // Format WhatsApp Message
+    const waText = encodeURIComponent(
+      `*طلب استشارة / مشروع جديد - AlKadasi Soft*\n\n` +
+      `👤 *الاسم:* ${name}\n` +
+      `📧 *البريد:* ${email || 'غير محدد'}\n` +
+      `📌 *نوع المشروع:* ${typeText}\n\n` +
+      `💬 *التفاصيل:*\n${message}`
+    );
+
+    // Target WhatsApp link (Replace with user's phone if available, or direct international format)
+    const waUrl = `https://api.whatsapp.com/send?text=${waText}`;
+    window.open(waUrl, '_blank');
+  },
+
+  handleEmailSubmit() {
+    const name = document.getElementById('userName')?.value.trim();
+    const email = document.getElementById('userEmail')?.value.trim();
+    const typeSelect = document.getElementById('projectType');
+    const typeText = typeSelect?.options[typeSelect.selectedIndex]?.text || 'Enterprise Inquiry';
+    const message = document.getElementById('userMessage')?.value.trim();
+
+    const subject = encodeURIComponent(`Inquiry from AlKadasi Soft Portfolio: ${typeText} (${name})`);
+    const body = encodeURIComponent(
+      `Name: ${name}\nEmail: ${email}\nProject Type: ${typeText}\n\nMessage Details:\n${message}`
+    );
+
+    window.location.href = `mailto:alkadasisoft@gmail.com?subject=${subject}&body=${body}`;
+  }
+};
+
+// Initialize Application on DOM Ready
+document.addEventListener('DOMContentLoaded', () => {
+  AppState.init();
+});
+
+</script>
+</body>
+</html>

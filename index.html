@@ -3,679 +3,1214 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AlKadasi Soft | خبير واستشاري أنظمة Oracle APEX والذكاء الاصطناعي المؤسسي</title>
-  <meta name="description" content="البورتفوليو الرسمي لـ AlKadasi Soft - متخصص في هندسة وتطوير أنظمة Oracle APEX المؤسسية، حلول ERP الشاملة، أمان قواعد بيانات Oracle (VPD)، ودمج الذكاء الاصطناعي.">
-  <meta name="keywords" content="Oracle APEX, Oracle Database, PL/SQL, ERP, AlKadasi Soft, القدسي سوفت, أوراكل ابكس, VPD Security, ORDS, FastAPI, AI Multi-Agent">
-  <meta name="author" content="AlKadasi Soft">
-  
-  <!-- Open Graph / Meta -->
+  <title>AlKadasi Soft | خبير ومهندس أنظمة Oracle APEX والذكاء الاصطناعي المؤسسي</title>
+  <meta name="description" content="البورتفوليو الرسمي لـ AlKadasi Soft - هندسة وتطوير أنظمة Oracle APEX المؤسسية، حلول ERP المتكاملة، أمان قواعد بيانات أوراكل (VPD)، وبناء منصات الذكاء الاصطناعي متعددة الوكلاء.">
+  <meta name="keywords" content="Oracle APEX, Oracle Database, PL/SQL, ERP, AlKadasi Soft, القدسي سوفت, أوراكل ابكس, VPD Security, ORDS, FastAPI, AI Multi-Agent, Mohammed Alkadasi">
+  <meta name="author" content="Mohammed Alkadasi — AlKadasi Soft">
+  <meta name="theme-color" content="#050811">
+
+  <!-- Open Graph / Social Meta -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="AlKadasi Soft | Senior Oracle APEX & AI Enterprise Architect">
-  <meta property="og:description" content="هندسة وتطوير أنظمة أوراكل أبكس المؤسسية وحلول الـ ERP وتأمين قواعد البيانات والذكاء الاصطناعي.">
-  
-  <!-- CSS Stylesheet -->
+  <meta property="og:url" content="https://mohammed1-alkadasi.github.io/">
+  <meta property="og:title" content="AlKadasi Soft | Senior Oracle APEX & Enterprise AI Architect">
+  <meta property="og:description" content="هندسة وتطوير أنظمة أوراكل أبكس المؤسسية، حلول ERP فائقة الأمان (VPD)، ودمج وكلاء الذكاء الاصطناعي.">
+
+  <!-- Fonts Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
   <link rel="stylesheet" href="style.css">
-  
-  <!-- Favicon -->
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+
+  <!-- Custom Brand SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%230ea5e9'/%3E%3Cstop offset='100%25' stop-color='%236366f1'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%23050811'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='url(%23g)' stroke-width='3'/%3E%3Cpath d='M20 44L32 18L44 44M24.5 35H39.5' stroke='url(%23g)' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3Ccircle cx='32' cy='46' r='3' fill='%2322d3ee'/%3E%3C/svg%3E">
 </head>
-<body>
+<body dir="rtl">
 
-  <!-- Ambient Glow Backgrounds -->
-  <div class="ambient-glow-1"></div>
-  <div class="ambient-glow-2"></div>
-  <div class="ambient-glow-3"></div>
+  <!-- Skip Navigation Link (Accessibility) -->
+  <a href="#main-content" class="skip-link" data-i18n="skip_to_content">الانتقال إلى المحتوى الرئيسي</a>
 
-  <!-- Sticky Glass Navbar -->
+  <!-- Top Scroll Progress Bar -->
+  <div class="scroll-progress-track" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- Interactive Neural Constellation Canvas & Ambient Layers -->
+  <canvas id="bgCanvas" class="bg-canvas" aria-hidden="true"></canvas>
+  <div class="bg-grid-pattern" aria-hidden="true"></div>
+  <div class="ambient-orb orb-1" aria-hidden="true"></div>
+  <div class="ambient-orb orb-2" aria-hidden="true"></div>
+  <div class="ambient-orb orb-3" aria-hidden="true"></div>
+
+  <!-- ======================================================================
+       Sticky Precision Glass Navigation
+       ====================================================================== -->
   <header class="navbar" id="navbar">
     <div class="container nav-container">
-      <a href="#home" class="nav-brand">
-        <div class="brand-icon">⚡</div>
-        <div class="brand-text">
+      <a href="#home" class="nav-brand" aria-label="AlKadasi Soft Home">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 32 32" fill="none">
+            <path d="M6 25L16 5L26 25" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M10.5 18.5H21.5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="16" cy="25.5" r="2.2" fill="#22d3ee"/>
+          </svg>
+        </div>
+        <div class="brand-text" dir="ltr">
           <span class="brand-name">AlKadasi <span class="text-gradient">Soft</span></span>
-          <span class="brand-tag">Oracle & AI Architect</span>
+          <span class="brand-tag" data-i18n="brand_tag">Oracle APEX &amp; AI Architect</span>
         </div>
       </a>
 
-      <!-- Navigation Links -->
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#home" class="nav-link active" data-i18n="nav_home">الرئيسة</a></li>
-        <li><a href="#capabilities" class="nav-link" data-i18n="nav_capabilities">الكفاءات والتقنيات</a></li>
-        <li><a href="#projects" class="nav-link" data-i18n="nav_projects">الأنظمة والمشاريع</a></li>
-        <li><a href="#architecture" class="nav-link" data-i18n="nav_architecture">المعمارية المؤسسية</a></li>
-        <li><a href="#services" class="nav-link" data-i18n="nav_services">الخدمات</a></li>
-        <li><a href="#contact" class="nav-link" data-i18n="nav_contact">تواصل معنا</a></li>
-      </ul>
+      <nav class="nav-menu-wrap" aria-label="Main Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home" class="nav-link active" data-i18n="nav_home">الرئيسة</a></li>
+          <li><a href="#capabilities" class="nav-link" data-i18n="nav_capabilities">الكفاءات</a></li>
+          <li><a href="#projects" class="nav-link" data-i18n="nav_projects">الأنظمة</a></li>
+          <li><a href="#architecture" class="nav-link" data-i18n="nav_architecture">المعمارية</a></li>
+          <li><a href="#estimator" class="nav-link" data-i18n="nav_estimator">مخطط المشروع</a></li>
+          <li><a href="#services" class="nav-link" data-i18n="nav_services">الخدمات</a></li>
+          <li><a href="#contact" class="nav-link" data-i18n="nav_contact">تواصل معنا</a></li>
+        </ul>
+      </nav>
 
-      <!-- Action Controls -->
       <div class="nav-actions">
+        <!-- Quick Command Palette Button -->
+        <button type="button" class="icon-pill-btn cmd-trigger" id="cmdOpenBtn" title="Quick Navigation (Ctrl+K)" aria-label="Open Command Palette">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+          </svg>
+          <kbd class="kbd-hint" dir="ltr">Ctrl K</kbd>
+        </button>
+
         <!-- Language Switcher -->
-        <button class="lang-toggle-btn" id="langToggleBtn" title="تغيير اللغة / Change Language">
-          <span id="langBtnText">English</span>
+        <button type="button" class="icon-pill-btn lang-toggle-btn" id="langToggleBtn" title="Switch Language / تغيير اللغة" aria-label="Toggle Language">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/>
+          </svg>
+          <span id="langBtnText">EN</span>
         </button>
 
         <!-- Theme Switcher -->
-        <button class="theme-toggle-btn" id="themeToggleBtn" title="تبديل النمط / Toggle Theme">
-          <span id="themeIcon">☀️</span>
+        <button type="button" class="icon-pill-btn theme-toggle-btn" id="themeToggleBtn" title="Toggle Theme / تبديل المظهر" aria-label="Toggle Light/Dark Theme">
+          <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/>
+          </svg>
+          <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+          </svg>
         </button>
 
-        <!-- Direct APEX Portal Link -->
-        <a href="/ords/" target="_blank" class="btn btn-outline-cyan btn-sm" data-i18n="nav_apex_portal">بوابة APEX ↗</a>
+        <!-- Primary Nav CTA -->
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta-btn">
+          <span data-i18n="nav_cta">استشارة فورية</span>
+          <svg class="dir-arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+          </svg>
+        </a>
 
-        <!-- CTA Button -->
-        <a href="#contact" class="btn btn-primary btn-sm" data-i18n="nav_cta">طلب استشارة</a>
-
-        <!-- Mobile Nav Hamburger -->
-        <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Open navigation menu">☰</button>
+        <!-- Mobile Menu Toggle -->
+        <button type="button" class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
       </div>
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section class="hero-section" id="home">
-    <div class="container hero-grid">
-      <div class="hero-content">
-        <div class="hero-badge-container">
-          <div class="hero-badge">
-            <span class="pulse-dot"></span>
-            <span data-i18n="hero_badge">مهندس حلول Oracle APEX المؤسسية ودمج الذكاء الاصطناعي</span>
+  <main id="main-content">
+
+    <!-- ======================================================================
+         Hero Section — Executive Architectural Stage
+         ====================================================================== -->
+    <section class="hero-section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge-row reveal-up">
+            <div class="hero-badge">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span data-i18n="hero_badge">مهندس معمارية Oracle APEX المؤسسية ودمج الذكاء الاصطناعي</span>
+            </div>
+          </div>
+
+          <h1 class="hero-title reveal-up delay-1">
+            <span class="hero-title-line" data-i18n="hero_title_prefix">نهندس أنظمة مؤسسية</span>
+            <span class="hero-title-line text-gradient" data-i18n="hero_title_highlight">بأمان بنكي وأداء فائق</span>
+            <span class="hero-typing-row" dir="ltr">
+              <span class="typing-bracket" aria-hidden="true">&gt;_</span>
+              <span class="text-gradient-cyan" id="typingText">Oracle APEX 24.x</span>
+              <span class="typing-caret" aria-hidden="true"></span>
+            </span>
+          </h1>
+
+          <p class="hero-subtitle reveal-up delay-2" data-i18n="hero_subtitle">
+            شريكك التقني في تصميم وبناء أنظمة الـ ERP الكبرى، تأمين قواعد بيانات Oracle عبر تقنيات العزل VPD، تسريع الأداء لمعالجة ملايين السجلات، ودمج وكلاء الذكاء الاصطناعي مباشرة في بيئة عملك.
+          </p>
+
+          <div class="hero-ctas reveal-up delay-3">
+            <a href="#projects" class="btn btn-primary btn-lg magnetic-btn">
+              <span data-i18n="hero_btn_projects">استكشف الأنظمة المنجزة</span>
+              <svg class="dir-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+              </svg>
+            </a>
+            <a href="https://wa.me/967771990767?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20AlKadasi%20Soft%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D8%A8%D8%AE%D8%B5%D9%88%D8%B5%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9%20Oracle%20APEX" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-lg magnetic-btn">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              <span data-i18n="hero_btn_contact">تواصل مباشر مع المطور</span>
+            </a>
+          </div>
+
+          <!-- Developer Direct Quick Bar -->
+          <div class="hero-quick-bar reveal-up delay-4">
+            <button type="button" class="quick-copy-chip" data-copy="771990767" id="heroCopyPhone" title="Copy Developer Phone">
+              <span class="chip-dot emerald"></span>
+              <span class="chip-label" data-i18n="hero_phone_label">رقم المطور:</span>
+              <span class="chip-value" dir="ltr">+967 771 990 767</span>
+              <svg class="copy-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>
+              </svg>
+            </button>
+            <div class="quick-meta-pill">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+              <span data-i18n="hero_sla">معايير أمان بنكية VPD &amp; RBAC</span>
+            </div>
           </div>
         </div>
 
-        <h1 class="hero-title">
-          <span data-i18n="hero_title_prefix">نبني أنظمة برمجية</span><br>
-          <span class="text-gradient" data-i18n="hero_title_highlight">مؤسسية فائقة الأمان والقوة</span><br>
-          <span class="text-gradient-cyan" id="typingText">Oracle APEX 24.x</span>
-        </h1>
+        <!-- Hero Interactive 3D Workbench Visual -->
+        <div class="hero-visual reveal-up delay-2">
+          <div class="workbench-card tilt-card" id="heroWorkbench">
+            <div class="workbench-topbar" dir="ltr">
+              <div class="terminal-dots" aria-hidden="true">
+                <span class="t-dot t-red"></span>
+                <span class="t-dot t-yellow"></span>
+                <span class="t-dot t-green"></span>
+              </div>
 
-        <p class="hero-subtitle" data-i18n="hero_subtitle">
-          خبير رائد في هندسة وتطوير أنظمة الـ ERP الكبرى، أتمتة الأعمال، تأمين قواعد بيانات Oracle، وبناء منصات الذكاء الاصطناعي متعددة الوكلاء المتكاملة مع تطبيقات المؤسسات.
-        </p>
+              <div class="workbench-tabs" role="tablist" aria-label="Architecture Code Previews">
+                <button type="button" class="wb-tab active" role="tab" aria-selected="true" data-wb-tab="vpd" dir="ltr">VPD_Core.sql</button>
+                <button type="button" class="wb-tab" role="tab" aria-selected="false" data-wb-tab="ai" dir="ltr">AI_ORDS.json</button>
+                <button type="button" class="wb-tab" role="tab" aria-selected="false" data-wb-tab="awr" dir="ltr">AWR_Tune.sql</button>
+              </div>
 
-        <div class="hero-ctas">
-          <a href="#projects" class="btn btn-primary btn-lg" data-i18n="hero_btn_projects">
-            <span>استكشف سابقة الأعمال</span>
-            <span>⚡</span>
-          </a>
-          <a href="#contact" class="btn btn-secondary btn-lg" data-i18n="hero_btn_contact">
-            <span>تواصل مع المطور</span>
-            <span>💬</span>
-          </a>
-        </div>
+              <div class="workbench-actions">
+                <button type="button" class="wb-action-btn" id="wbCopyBtn" title="Copy snippet" aria-label="Copy code snippet">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+                </button>
+                <button type="button" class="wb-run-btn" id="wbRunBtn" title="Run Simulation">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+                  <span data-i18n="wb_run">تشغيل</span>
+                </button>
+              </div>
+            </div>
 
-        <!-- Tech Strip -->
-        <div class="hero-tech-strip">
-          <span class="hero-tech-label" data-i18n="hero_tech_title">التقنيات الأساسية:</span>
-          <span class="tech-pill">Oracle APEX 24.x</span>
-          <span class="tech-pill">Oracle DB 19c/23c</span>
-          <span class="tech-pill">PL/SQL Packages</span>
-          <span class="tech-pill">VPD & RLS Security</span>
-          <span class="tech-pill">Universal Theme CSS</span>
-          <span class="tech-pill">ORDS & REST APIs</span>
-          <span class="tech-pill">Multi-Agent AI</span>
+            <div class="workbench-code" id="workbenchCode" dir="ltr">
+              <!-- Populated dynamically by script.js -->
+            </div>
+
+            <div class="workbench-console" id="workbenchConsole" dir="ltr">
+              <span class="console-badge">READY</span>
+              <span class="console-msg" id="wbConsoleMsg">Oracle DB 23ai Connected • APEX 24.x Runtime Active</span>
+            </div>
+
+            <div class="workbench-footer" dir="ltr">
+              <span class="wb-status"><i class="status-led"></i> ORDS 24.x</span>
+              <span class="wb-sep">•</span>
+              <span>TLS 1.3 / OAuth2</span>
+              <span class="wb-sep">•</span>
+              <span id="wbMetricTag">Latency: 14ms</span>
+            </div>
+          </div>
+
+          <!-- Cleanly Docked Dual Telemetry Strip (Zero Overlap) -->
+          <div class="hero-telemetry-dock">
+            <div class="telemetry-pill">
+              <div class="metric-pill-icon cyan">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/>
+                </svg>
+              </div>
+              <div class="metric-pill-text">
+                <strong dir="ltr">100% VPD</strong>
+                <span data-i18n="stat_security">عزل فروع ومطابقة معايير</span>
+              </div>
+            </div>
+
+            <div class="telemetry-pill">
+              <div class="metric-pill-icon gold">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/>
+                </svg>
+              </div>
+              <div class="metric-pill-text">
+                <strong dir="ltr">&lt; 18ms</strong>
+                <span data-i18n="stat_latency">استجابة SQL بعد الضبط</span>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
+    </section>
 
-      <!-- Hero Visual Terminal Card -->
-      <div class="hero-visual">
-        <div class="floating-stat-badge stat-badge-1">
-          <div class="stat-icon cyan">🛡️</div>
-          <div class="stat-info">
-            <div class="stat-num">100%</div>
-            <div class="stat-lbl" data-i18n="stat_security">أمان VPD ومطابقة المعايير</div>
-          </div>
+    <!-- ======================================================================
+         Kinetic Technology Stack Marquee
+         ====================================================================== -->
+    <div class="marquee-band" aria-label="Core Enterprise Technologies">
+      <div class="marquee-track">
+        <div class="marquee-group" dir="ltr">
+          <span class="marquee-item"><i class="m-dot"></i>Oracle APEX 24.x</span>
+          <span class="marquee-item"><i class="m-dot"></i>Oracle Database 19c / 23ai</span>
+          <span class="marquee-item"><i class="m-dot"></i>PL/SQL Enterprise Packages</span>
+          <span class="marquee-item"><i class="m-dot"></i>Virtual Private Database (VPD)</span>
+          <span class="marquee-item"><i class="m-dot"></i>ORDS REST Services</span>
+          <span class="marquee-item"><i class="m-dot"></i>Multi-Agent AI Systems</span>
+          <span class="marquee-item"><i class="m-dot"></i>FastAPI &amp; Qdrant Vector DB</span>
+          <span class="marquee-item"><i class="m-dot"></i>Oracle Text Full-Text OCR</span>
+          <span class="marquee-item"><i class="m-dot"></i>Universal Theme Engineering</span>
+          <span class="marquee-item"><i class="m-dot"></i>AWR Performance Tuning</span>
+          <span class="marquee-item"><i class="m-dot"></i>OAuth2 &amp; Granular RBAC</span>
+          <span class="marquee-item"><i class="m-dot"></i>Docker Microservices</span>
         </div>
-
-        <div class="floating-stat-badge stat-badge-2">
-          <div class="stat-icon gold">🚀</div>
-          <div class="stat-info">
-            <div class="stat-num">+20</div>
-            <div class="stat-lbl" data-i18n="stat_systems">أنظمة مؤسسية منجزة</div>
-          </div>
-        </div>
-
-        <div class="terminal-glass-card">
-          <div class="terminal-header">
-            <div class="terminal-dots">
-              <span class="t-dot t-red"></span>
-              <span class="t-dot t-yellow"></span>
-              <span class="t-dot t-green"></span>
-            </div>
-            <span class="terminal-title">alkadasi_core_architecture.sql</span>
-            <span style="font-size:0.75rem; color:var(--accent-emerald);">● CONNECTED</span>
-          </div>
-          <div class="terminal-body">
-            <div class="terminal-line">
-              <span class="t-prompt">SQL&gt;</span>
-              <span class="t-cmd"><span class="t-keyword">CREATE OR REPLACE PACKAGE BODY</span> PKG_ENTERPRISE_ERP <span class="t-keyword">AS</span></span>
-            </div>
-            <div class="terminal-line">
-              <span class="t-prompt">&nbsp;&nbsp;</span>
-              <span class="t-keyword">PROCEDURE</span> init_tenant_context(p_tenant_id <span class="t-keyword">IN</span> NUMBER) <span class="t-keyword">IS</span>
-            </div>
-            <div class="terminal-line">
-              <span class="t-prompt">&nbsp;&nbsp;</span>
-              <span class="t-keyword">BEGIN</span>
-            </div>
-            <div class="terminal-line">
-              <span class="t-prompt">&nbsp;&nbsp;&nbsp;&nbsp;</span>
-              <span class="t-comment">-- Banking-grade Virtual Private Database (VPD) Isolation</span>
-            </div>
-            <div class="terminal-line">
-              <span class="t-prompt">&nbsp;&nbsp;&nbsp;&nbsp;</span>
-              DBMS_SESSION.SET_CONTEXT(<span class="t-string">'ALKADASI_CTX'</span>, <span class="t-string">'BRANCH_ID'</span>, p_tenant_id);
-            </div>
-            <div class="terminal-line">
-              <span class="t-prompt">&nbsp;&nbsp;&nbsp;&nbsp;</span>
-              <span class="t-comment">-- Fast ORDS REST Hook for AlKadasi AI Intelligence Center</span>
-            </div>
-            <div class="terminal-line">
-              <span class="t-prompt">&nbsp;&nbsp;&nbsp;&nbsp;</span>
-              PKG_AI_ROUTER.DISPATCH_AGENT_EVALUATION(p_tenant_id);
-            </div>
-            <div class="terminal-line">
-              <span class="t-prompt">&nbsp;&nbsp;</span>
-              <span class="t-keyword">END</span> init_tenant_context;
-            </div>
-            <div class="terminal-line">
-              <span class="t-prompt">SQL&gt;</span>
-              <span class="t-cmd">EXECUTE PKG_ENTERPRISE_ERP.init_tenant_context(101);</span>
-            </div>
-            <div class="terminal-line">
-              <span class="t-output">✔ PL/SQL procedure successfully completed.</span>
-            </div>
-            <div class="terminal-line">
-              <span class="t-output">✔ Tenant #101 Isolated. Oracle APEX 24.x Session Active.</span>
-            </div>
-          </div>
+        <div class="marquee-group" aria-hidden="true" dir="ltr">
+          <span class="marquee-item"><i class="m-dot"></i>Oracle APEX 24.x</span>
+          <span class="marquee-item"><i class="m-dot"></i>Oracle Database 19c / 23ai</span>
+          <span class="marquee-item"><i class="m-dot"></i>PL/SQL Enterprise Packages</span>
+          <span class="marquee-item"><i class="m-dot"></i>Virtual Private Database (VPD)</span>
+          <span class="marquee-item"><i class="m-dot"></i>ORDS REST Services</span>
+          <span class="marquee-item"><i class="m-dot"></i>Multi-Agent AI Systems</span>
+          <span class="marquee-item"><i class="m-dot"></i>FastAPI &amp; Qdrant Vector DB</span>
+          <span class="marquee-item"><i class="m-dot"></i>Oracle Text Full-Text OCR</span>
+          <span class="marquee-item"><i class="m-dot"></i>Universal Theme Engineering</span>
+          <span class="marquee-item"><i class="m-dot"></i>AWR Performance Tuning</span>
+          <span class="marquee-item"><i class="m-dot"></i>OAuth2 &amp; Granular RBAC</span>
+          <span class="marquee-item"><i class="m-dot"></i>Docker Microservices</span>
         </div>
       </div>
     </div>
-  </section>
 
-  <!-- Live Counters Section -->
-  <section class="counters-section">
-    <div class="container">
-      <div class="counters-grid">
-        <div class="counter-card">
-          <div class="counter-number text-gradient" data-target="10" data-suffix="+">0</div>
-          <div class="counter-label" data-i18n="counter_years">سنوات خبرة في Oracle</div>
-        </div>
-        <div class="counter-card">
-          <div class="counter-number text-gradient-cyan" data-target="20" data-suffix="+">0</div>
-          <div class="counter-label" data-i18n="counter_apps">نظام ERP ومؤسسي مكتمل</div>
-        </div>
-        <div class="counter-card">
-          <div class="counter-number text-gradient-gold" data-target="50" data-suffix="M+">0</div>
-          <div class="counter-label" data-i18n="counter_records">سجل بيانات معالج بسلاسة</div>
-        </div>
-        <div class="counter-card">
-          <div class="counter-number text-gradient" data-target="100" data-suffix="%">0</div>
-          <div class="counter-label" data-i18n="counter_satisfaction">نسبة استقرار وموثوقية الأنظمة</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Capabilities Section -->
-  <section id="capabilities">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-badge" data-i18n="cap_badge">القدرات التقنية الجوهرية</span>
-        <h2 class="section-title" data-i18n="cap_title">كفاءات رائدة في بيئة أوراكل السحابية والمؤسسية</h2>
-        <p class="section-subtitle" data-i18n="cap_subtitle">نجمع بين القوة المتوارثة لقواعد بيانات أوراكل وسرعة تطوير Oracle APEX مع أحدث تقنيات الذكاء الاصطناعي.</p>
-      </div>
-
-      <div class="capabilities-grid">
-        <!-- Capability 1 -->
-        <div class="capability-card">
-          <div class="capability-icon-wrap">⚡</div>
-          <h3 class="capability-title" data-i18n="cap1_title">هندسة واجهات وتطبيقات Oracle APEX</h3>
-          <p class="capability-desc" data-i18n="cap1_desc">
-            تطوير تطبيقات فائقة السرعة والاستجابة، تخصيص Universal Theme عبر CSS/JS المتقدم، وتصميم تقارير تفاعلية (Interactive Grids/Reports) ونماذج معقدة.
-          </p>
-          <ul class="capability-list">
-            <li class="capability-item">
-              <svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
-              <span data-i18n="cap1_item1">تصميم واجهات معاصرة وشاشات تفاعلية ديناميكية</span>
-            </li>
-            <li class="capability-item">
-              <svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
-              <span data-i18n="cap1_item2">تخصيص كامل لـ Universal Theme و CSS مخصص</span>
-            </li>
-            <li class="capability-item">
-              <svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
-              <span data-i18n="cap1_item3">تطوير إضافات Plugins و Dynamic Actions متقدمة</span>
-            </li>
-          </ul>
-        </div>
-
-        <!-- Capability 2 -->
-        <div class="capability-card">
-          <div class="capability-icon-wrap">💾</div>
-          <h3 class="capability-title" data-i18n="cap2_title">معمارية قواعد بيانات أوراكل و PL/SQL</h3>
-          <p class="capability-desc" data-i18n="cap2_desc">
-            تصميم المخططات العلاقية المعقدة، كتابة حزم (Packages) وإجراءات مخزنة فائقة الأداء، وضبط استعلامات SQL ومعالجة ملايين السجلات (Tuning & AWR).
-          </p>
-          <ul class="capability-list">
-            <li class="capability-item">
-              <svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
-              <span data-i18n="cap2_item1">بناء حزم PL/SQL ضخمة لمنطق الأعمال الداخلي</span>
-            </li>
-            <li class="capability-item">
-              <svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
-              <span data-i18n="cap2_item2">ضبط وتحسين أداء الاستعلامات وفهارس Oracle Text</span>
-            </li>
-            <li class="capability-item">
-              <svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
-              <span data-i18n="cap2_item3">تقسيم الجداول (Partitioning) وإدارة التخزين BLOB</span>
-            </li>
-          </ul>
-        </div>
-
-        <!-- Capability 3 -->
-        <div class="capability-card">
-          <div class="capability-icon-wrap">🔒</div>
-          <h3 class="capability-title" data-i18n="cap3_title">الأمان المؤسسي والـ Multi-Tenancy (VPD)</h3>
-          <p class="capability-desc" data-i18n="cap3_desc">
-            تطبيق معايير الأمان البنكي عبر سياسات الأمان الافتراضية (Virtual Private Database - VPD) لعزل بيانات الفروع والشركات، وإدارة الصلاحيات الدقيقة (RBAC).
-          </p>
-          <ul class="capability-list">
-            <li class="capability-item">
-              <svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
-              <span data-i18n="cap3_item1">عزل كامل لبيانات الشركات المتعددة عبر VPD</span>
-            </li>
-            <li class="capability-item">
-              <svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
-              <span data-i18n="cap3_item2">مصفوفات صلاحيات أمنية دقيقة (Roles & Permissions)</span>
-            </li>
-            <li class="capability-item">
-              <svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
-              <span data-i18n="cap3_item3">سجل تدقيق شامل (Audit Trail) لجميع الحركات الحساسة</span>
-            </li>
-          </ul>
-        </div>
-
-        <!-- Capability 4 -->
-        <div class="capability-card">
-          <div class="capability-icon-wrap">🤖</div>
-          <h3 class="capability-title" data-i18n="cap4_title">دمج الذكاء الاصطناعي وخدمات REST APIs</h3>
-          <p class="capability-desc" data-i18n="cap4_desc">
-            ربط بيئات أوراكل و APEX مع وكلاء الذكاء الاصطناعي الحديثة عبر Oracle REST Data Services (ORDS)، خوادم FastAPI، وبنوك المعرفة المتجهية (Vector DBs).
-          </p>
-          <ul class="capability-list">
-            <li class="capability-item">
-              <svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
-              <span data-i18n="cap4_item1">بناء واجهات REST APIs متوافقة كلياً مع APEX</span>
-            </li>
-            <li class="capability-item">
-              <svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
-              <span data-i18n="cap4_item2">تطوير أنظمة Multi-Agent ذكية لمراقبة القرارات</span>
-            </li>
-            <li class="capability-item">
-              <svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
-              <span data-i18n="cap4_item3">تضمين الذكاء الاصطناعي في نماذج الأعمال اليومية</span>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Major Projects Showcase -->
-  <section id="projects">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-badge" data-i18n="proj_badge">معرض الأعمال والأنظمة</span>
-        <h2 class="section-title" data-i18n="proj_title">أنظمة عملاقة تعمل في بيئات الإنتاج الحقيقية</h2>
-        <p class="section-subtitle" data-i18n="proj_subtitle">نماذج من الأنظمة المؤسسية التي تم تصميمها وتطويرها ونشرها بنجاح.</p>
-      </div>
-
-      <!-- Filter Buttons -->
-      <div class="projects-filter-bar">
-        <button class="filter-btn active" data-filter="all" data-i18n="filter_all">كافة الأنظمة</button>
-        <button class="filter-btn" data-filter="apex-erp" data-i18n="filter_apex">أنظمة Oracle APEX & ERP</button>
-        <button class="filter-btn" data-filter="ai-tech" data-i18n="filter_ai">الذكاء الاصطناعي Multi-Agent</button>
-        <button class="filter-btn" data-filter="db-security" data-i18n="filter_sec">الأمان وقواعد البيانات</button>
-      </div>
-
-      <!-- Projects Grid -->
-      <div class="projects-grid">
-        <!-- Project 1: ERPSmartCore & University ERP -->
-        <div class="project-card" data-category="apex-erp">
-          <div class="project-preview-header">
-            <div class="project-visual-pattern" style="background: radial-gradient(circle, #1e3a8a 0%, #0f172a 100%);">
-              <span style="font-size: 4.5rem;">🎓</span>
+    <!-- ======================================================================
+         Impact Counters — Precision KPI Bento Strip
+         ====================================================================== -->
+    <section class="counters-section" aria-label="Key Performance Metrics">
+      <div class="container">
+        <div class="counters-grid">
+          <div class="counter-card spotlight-card reveal-up">
+            <div class="counter-top">
+              <span class="counter-icon-mini">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </span>
+              <span class="counter-trend" dir="ltr">EXPERIENCE</span>
             </div>
-            <span class="project-badge-tag">ENTERPRISE ERP</span>
+            <div class="counter-number text-gradient" dir="ltr" data-target="10" data-suffix="+">0</div>
+            <div class="counter-label" data-i18n="counter_years">سنوات خبرة في هندسة أوراكل</div>
           </div>
-          <div class="project-body">
-            <h3 class="project-title" data-i18n="proj1_title">نظام ERPSmartCore & ERP University</h3>
-            <p class="project-desc" data-i18n="proj1_desc">
-              نظام تخطيط موارد مؤسسات ضخم مصمم للجامعات والمؤسسات التعليمية الكبرى؛ يشمل الشؤون الأكاديمية، الفوترة، إدارة الطلاب، ثيمات CSS مخصصة، وعزل الفروع بتقنية VPD.
+
+          <div class="counter-card spotlight-card reveal-up delay-1">
+            <div class="counter-top">
+              <span class="counter-icon-mini cyan">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              </span>
+              <span class="counter-trend" dir="ltr">PRODUCTION</span>
+            </div>
+            <div class="counter-number text-gradient-cyan" dir="ltr" data-target="20" data-suffix="+">0</div>
+            <div class="counter-label" data-i18n="counter_apps">نظام ERP ومؤسسي مكتمل</div>
+          </div>
+
+          <div class="counter-card spotlight-card reveal-up delay-2">
+            <div class="counter-top">
+              <span class="counter-icon-mini gold">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg>
+              </span>
+              <span class="counter-trend" dir="ltr">THROUGHPUT</span>
+            </div>
+            <div class="counter-number text-gradient-gold" dir="ltr" data-target="50" data-suffix="M+">0</div>
+            <div class="counter-label" data-i18n="counter_records">سجل بيانات معالج بسلاسة</div>
+          </div>
+
+          <div class="counter-card spotlight-card reveal-up delay-3">
+            <div class="counter-top">
+              <span class="counter-icon-mini emerald">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              </span>
+              <span class="counter-trend" dir="ltr">RELIABILITY</span>
+            </div>
+            <div class="counter-number text-gradient-emerald" dir="ltr" data-target="99.9" data-decimals="1" data-suffix="%">0</div>
+            <div class="counter-label" data-i18n="counter_satisfaction">نسبة استقرار وموثوقية الأنظمة</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         Core Capabilities — Bento Grid with Cursor Spotlight
+         ====================================================================== -->
+    <section id="capabilities" class="section-spaced">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+            <span data-i18n="cap_badge">القدرات التقنية الجوهرية</span>
+          </span>
+          <h2 class="section-title" data-i18n="cap_title">كفاءات رائدة في بيئة أوراكل السحابية والمؤسسية</h2>
+          <p class="section-subtitle" data-i18n="cap_subtitle">نجمع بين القوة المتوارثة لقواعد بيانات أوراكل وسرعة تطوير Oracle APEX مع أحدث تقنيات الذكاء الاصطناعي.</p>
+        </div>
+
+        <div class="capabilities-grid">
+          <!-- Capability 1 -->
+          <article class="capability-card spotlight-card reveal-up">
+            <div class="cap-card-head">
+              <div class="capability-icon-wrap cyan">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/>
+                </svg>
+              </div>
+              <span class="cap-index" dir="ltr">01 / APEX UI</span>
+            </div>
+            <h3 class="capability-title" data-i18n="cap1_title">هندسة واجهات وتطبيقات Oracle APEX</h3>
+            <p class="capability-desc" data-i18n="cap1_desc">
+              تطوير تطبيقات فائقة السرعة والاستجابة، تخصيص Universal Theme عبر CSS/JS المتقدم، وتصميم تقارير تفاعلية (Interactive Grids/Reports) ونماذج معقدة.
             </p>
-            <div class="project-tech-tags">
-              <span class="project-tech-tag">Oracle APEX 24.x</span>
-              <span class="project-tech-tag">VPD Multi-Branch</span>
-              <span class="project-tech-tag">Custom CSS Theme</span>
-              <span class="project-tech-tag">PL/SQL Packages</span>
-            </div>
-          </div>
-          <div class="project-card-footer">
-            <button class="project-link-btn" data-project-id="proj1" data-i18n="proj_btn_details">عرض التفاصيل المعمارية ←</button>
-          </div>
-        </div>
+            <ul class="capability-list">
+              <li class="capability-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="cap1_item1">تصميم واجهات معاصرة وشاشات تفاعلية ديناميكية</span>
+              </li>
+              <li class="capability-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="cap1_item2">تخصيص كامل لـ Universal Theme و CSS مخصص</span>
+              </li>
+              <li class="capability-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="cap1_item3">تطوير إضافات Plugins و Dynamic Actions متقدمة</span>
+              </li>
+            </ul>
+          </article>
 
-        <!-- Project 2: AlKadasi AI Intelligence Center -->
-        <div class="project-card" data-category="ai-tech">
-          <div class="project-preview-header">
-            <div class="project-visual-pattern" style="background: radial-gradient(circle, #4338ca 0%, #0f172a 100%);">
-              <span style="font-size: 4.5rem;">🤖</span>
+          <!-- Capability 2 -->
+          <article class="capability-card spotlight-card reveal-up delay-1">
+            <div class="cap-card-head">
+              <div class="capability-icon-wrap indigo">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/>
+                </svg>
+              </div>
+              <span class="cap-index" dir="ltr">02 / PL-SQL</span>
             </div>
-            <span class="project-badge-tag">AI MULTI-AGENT</span>
-          </div>
-          <div class="project-body">
-            <h3 class="project-title" data-i18n="proj2_title">AlKadasi AI Intelligence Center</h3>
-            <p class="project-desc" data-i18n="proj2_desc">
-              منصة ذكاء اصطناعي مؤتمتة متعددة الوكلاء (10 Autonomous Agents) تراقب وتقيم وتوصي بأحدث تقنيات الذكاء الاصطناعي مع واجهة REST API متوافقة مع Oracle APEX.
+            <h3 class="capability-title" data-i18n="cap2_title">معمارية قواعد بيانات أوراكل و PL/SQL</h3>
+            <p class="capability-desc" data-i18n="cap2_desc">
+              تصميم المخططات العلاقية المعقدة، كتابة حزم (Packages) وإجراءات مخزنة فائقة الأداء، وضبط استعلامات SQL ومعالجة ملايين السجلات (Tuning &amp; AWR).
             </p>
-            <div class="project-tech-tags">
-              <span class="project-tech-tag">FastAPI REST</span>
-              <span class="project-tech-tag">10 Autonomous Agents</span>
-              <span class="project-tech-tag">Qdrant Vector DB</span>
-              <span class="project-tech-tag">APEX JSON Feed</span>
-            </div>
-          </div>
-          <div class="project-card-footer">
-            <button class="project-link-btn" data-project-id="proj2" data-i18n="proj_btn_details">عرض التفاصيل المعمارية ←</button>
-          </div>
-        </div>
+            <ul class="capability-list">
+              <li class="capability-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="cap2_item1">بناء حزم PL/SQL ضخمة لمنطق الأعمال الداخلي</span>
+              </li>
+              <li class="capability-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="cap2_item2">ضبط وتحسين أداء الاستعلامات وفهارس Oracle Text</span>
+              </li>
+              <li class="capability-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="cap2_item3">تقسيم الجداول (Partitioning) وإدارة التخزين BLOB</span>
+              </li>
+            </ul>
+          </article>
 
-        <!-- Project 3: Archive Management System -->
-        <div class="project-card" data-category="db-security">
-          <div class="project-preview-header">
-            <div class="project-visual-pattern" style="background: radial-gradient(circle, #065f46 0%, #0f172a 100%);">
-              <span style="font-size: 4.5rem;">📁</span>
+          <!-- Capability 3 -->
+          <article class="capability-card spotlight-card reveal-up delay-2">
+            <div class="cap-card-head">
+              <div class="capability-icon-wrap emerald">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><rect x="9" y="10" width="6" height="5" rx="1"/><path d="M10 10V8a2 2 0 1 1 4 0v2"/>
+                </svg>
+              </div>
+              <span class="cap-index" dir="ltr">03 / VPD SEC</span>
             </div>
-            <span class="project-badge-tag">ECM ARCHIVING</span>
-          </div>
-          <div class="project-body">
-            <h3 class="project-title" data-i18n="proj3_title">Archive Management & ECM System</h3>
-            <p class="project-desc" data-i18n="proj3_desc">
-              نظام أرشفة إلكتروني مؤسسي متكامل مبني بالكامل داخل Oracle Database مع 14 صفحة APEX، بحث نصي كامل بأوراكل Text، دورة حياة المستندات وسجل تدقيق تفصيلي.
+            <h3 class="capability-title" data-i18n="cap3_title">الأمان المؤسسي والـ Multi-Tenancy (VPD)</h3>
+            <p class="capability-desc" data-i18n="cap3_desc">
+              تطبيق معايير الأمان البنكي عبر سياسات الأمان الافتراضية (Virtual Private Database - VPD) لعزل بيانات الفروع والشركات، وإدارة الصلاحيات الدقيقة (RBAC).
             </p>
-            <div class="project-tech-tags">
-              <span class="project-tech-tag">Oracle Text OCR</span>
-              <span class="project-tech-tag">BLOB In-DB Storage</span>
-              <span class="project-tech-tag">Lifecycle Workflows</span>
-              <span class="project-tech-tag">Audit Trail Log</span>
-            </div>
-          </div>
-          <div class="project-card-footer">
-            <button class="project-link-btn" data-project-id="proj3" data-i18n="proj_btn_details">عرض التفاصيل المعمارية ←</button>
-          </div>
-        </div>
+            <ul class="capability-list">
+              <li class="capability-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="cap3_item1">عزل كامل لبيانات الشركات المتعددة عبر VPD</span>
+              </li>
+              <li class="capability-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="cap3_item2">مصفوفات صلاحيات أمنية دقيقة (Roles &amp; Permissions)</span>
+              </li>
+              <li class="capability-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="cap3_item3">سجل تدقيق شامل (Audit Trail) لجميع الحركات الحساسة</span>
+              </li>
+            </ul>
+          </article>
 
-        <!-- Project 4: Dental Clinic ERP -->
-        <div class="project-card" data-category="apex-erp">
-          <div class="project-preview-header">
-            <div class="project-visual-pattern" style="background: radial-gradient(circle, #0e7490 0%, #0f172a 100%);">
-              <span style="font-size: 4.5rem;">🏥</span>
+          <!-- Capability 4 -->
+          <article class="capability-card spotlight-card reveal-up delay-3">
+            <div class="cap-card-head">
+              <div class="capability-icon-wrap gold">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2v4"/><path d="M12 18v4"/><path d="m4.93 4.93 2.83 2.83"/><path d="m16.24 16.24 2.83 2.83"/><path d="M2 12h4"/><path d="M18 12h4"/><path d="m4.93 19.07 2.83-2.83"/><path d="m16.24 7.76 2.83-2.83"/><circle cx="12" cy="12" r="4"/>
+                </svg>
+              </div>
+              <span class="cap-index" dir="ltr">04 / AI &amp; API</span>
             </div>
-            <span class="project-badge-tag">HEALTHCARE ERP</span>
-          </div>
-          <div class="project-body">
-            <h3 class="project-title" data-i18n="proj4_title">Dental Clinic & Healthcare ERP</h3>
-            <p class="project-desc" data-i18n="proj4_desc">
-              نظام متكامل لإدارة المراكز الطبية وعيادات الأسنان يشمل السجلات الإلكترونية، المخططات السنية، مواعيد الأطباء، الفواتير، ومتابعة العلاجات.
+            <h3 class="capability-title" data-i18n="cap4_title">دمج الذكاء الاصطناعي وخدمات REST APIs</h3>
+            <p class="capability-desc" data-i18n="cap4_desc">
+              ربط بيئات أوراكل و APEX مع وكلاء الذكاء الاصطناعي الحديثة عبر Oracle REST Data Services (ORDS)، خوادم FastAPI، وبنوك المعرفة المتجهية (Vector DBs).
             </p>
-            <div class="project-tech-tags">
-              <span class="project-tech-tag">Interactive Dental Chart</span>
-              <span class="project-tech-tag">Appointments Queue</span>
-              <span class="project-tech-tag">Insurance Billing</span>
-            </div>
-          </div>
-          <div class="project-card-footer">
-            <button class="project-link-btn" data-project-id="proj4" data-i18n="proj_btn_details">عرض التفاصيل المعمارية ←</button>
-          </div>
-        </div>
-
-        <!-- Project 5: Advertising ERP -->
-        <div class="project-card" data-category="apex-erp">
-          <div class="project-preview-header">
-            <div class="project-visual-pattern" style="background: radial-gradient(circle, #9a3412 0%, #0f172a 100%);">
-              <span style="font-size: 4.5rem;">📊</span>
-            </div>
-            <span class="project-badge-tag">MEDIA ERP</span>
-          </div>
-          <div class="project-body">
-            <h3 class="project-title" data-i18n="proj5_title">Advertising & Media ERP</h3>
-            <p class="project-desc" data-i18n="proj5_desc">
-              حل مؤسسي لشركات الدعاية والإعلان لإدارة الحملات التسويقية، جدولة شاشات ولوحات الإعلانات الخارجية، وإدارة العقود والمدفوعات.
-            </p>
-            <div class="project-tech-tags">
-              <span class="project-tech-tag">Billboard Matrix Scheduler</span>
-              <span class="project-tech-tag">Contract Lifecycle</span>
-              <span class="project-tech-tag">Revenue Analytics</span>
-            </div>
-          </div>
-          <div class="project-card-footer">
-            <button class="project-link-btn" data-project-id="proj5" data-i18n="proj_btn_details">عرض التفاصيل المعمارية ←</button>
-          </div>
+            <ul class="capability-list">
+              <li class="capability-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="cap4_item1">بناء واجهات REST APIs متوافقة كلياً مع APEX</span>
+              </li>
+              <li class="capability-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="cap4_item2">تطوير أنظمة Multi-Agent ذكية لمراقبة القرارات</span>
+              </li>
+              <li class="capability-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="cap4_item3">تضمين الذكاء الاصطناعي في نماذج الأعمال اليومية</span>
+              </li>
+            </ul>
+          </article>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Interactive Architecture Visualizer Section -->
-  <section class="architecture-section" id="architecture">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-badge" data-i18n="arch_badge">التكامل والمعمارية التقنية</span>
-        <h2 class="section-title" data-i18n="arch_title">معمارية مؤسسية ثلاثية الطبقات فائقة الموثوقية</h2>
-        <p class="section-subtitle" data-i18n="arch_subtitle">تكامل سلس بين طبقة العرض والواجهات، وطبقة الأعمال والأمان، ونواة البيانات والذكاء الاصطناعي.</p>
-      </div>
-
-      <div class="architecture-box">
-        <div class="arch-flow-diagram">
-          <!-- Node 1 -->
-          <div class="arch-node">
-            <div class="arch-icon">💻</div>
-            <span class="arch-node-tag">TIER 1: PRESENTATION</span>
-            <h4 class="arch-node-title" data-i18n="arch_node1_title">واجهات المستخدم الحديثة</h4>
-            <p class="arch-node-desc" data-i18n="arch_node1_desc">
-              صفحات Oracle APEX سريعة الاستجابة، Universal Theme معدل، وتطبيقات ويب حديثة.
-            </p>
-          </div>
-
-          <!-- Node 2 -->
-          <div class="arch-node">
-            <div class="arch-icon">🌐</div>
-            <span class="arch-node-tag">TIER 2: API & GATEWAY</span>
-            <h4 class="arch-node-title" data-i18n="arch_node2_title">بوابة الربط و REST Services</h4>
-            <p class="arch-node-desc" data-i18n="arch_node2_desc">
-              خوادم ORDS و FastAPI للتبادل اللحظي للبيانات المشفرة JSON ومصادقة OAUTH2.
-            </p>
-          </div>
-
-          <!-- Node 3 -->
-          <div class="arch-node">
-            <div class="arch-icon">🛡️</div>
-            <span class="arch-node-tag">TIER 3: LOGIC & SECURITY</span>
-            <h4 class="arch-node-title" data-i18n="arch_node3_title">طبقة المنطق والأمان (VPD)</h4>
-            <p class="arch-node-desc" data-i18n="arch_node3_desc">
-              حزم PL/SQL وسياسات أمان Virtual Private Database لعزل الفروع متعددة المستأجرين.
-            </p>
-          </div>
-
-          <!-- Node 4 -->
-          <div class="arch-node">
-            <div class="arch-icon">🧠</div>
-            <span class="arch-node-tag">TIER 4: CORE & AI</span>
-            <h4 class="arch-node-title" data-i18n="arch_node4_title">قواعد البيانات ونواة الذكاء الاصطناعي</h4>
-            <p class="arch-node-desc" data-i18n="arch_node4_desc">
-              Oracle Database 19c/23c مع معالجة المتجهات (AI Vector Search) ووكلاء الذكاء الاصطناعي.
-            </p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Services Section -->
-  <section id="services">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-badge" data-i18n="serv_badge">خدماتنا المؤسسية</span>
-        <h2 class="section-title" data-i18n="serv_title">حلول استشارية وتطويرية مخصصة لأعمالك</h2>
-        <p class="section-subtitle" data-i18n="serv_subtitle">نساعد الشركات والمؤسسات على تحويل عملياتها المعقدة إلى أنظمة رقمية سريعة وموثوقة.</p>
-      </div>
-
-      <div class="services-grid">
-        <div class="service-card">
-          <div class="service-num">01</div>
-          <h3 class="service-title" data-i18n="serv1_title">تطوير أنظمة ERP مخصصة</h3>
-          <p class="service-desc" data-i18n="serv1_desc">
-            بناء وتفصيل حلول تخطيط موارد المؤسسات وفق الاحتياجات الدقيقة لمنشأتك، مع ربط كافة الأقسام المالية والإدارية واللوجستية في لوحة تحكم واحدة.
-          </p>
+    <!-- ======================================================================
+         Major Enterprise Projects Showcase — Bespoke Mini-UI Previews
+         ====================================================================== -->
+    <section id="projects" class="section-spaced">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>
+            <span data-i18n="proj_badge">معرض الأعمال والأنظمة</span>
+          </span>
+          <h2 class="section-title" data-i18n="proj_title">أنظمة عملاقة تعمل في بيئات الإنتاج الحقيقية</h2>
+          <p class="section-subtitle" data-i18n="proj_subtitle">نماذج من الأنظمة المؤسسية التي تم تصميمها وتطويرها ونشرها بأعلى معايير الموثوقية.</p>
         </div>
 
-        <div class="service-card">
-          <div class="service-num">02</div>
-          <h3 class="service-title" data-i18n="serv2_title">تحديث وترقية تطبيقات Oracle APEX</h3>
-          <p class="service-desc" data-i18n="serv2_desc">
-            إعادة هيكلة واجهات وتطبيقات APEX القديمة ونقلها إلى أحدث الإصدارات مع تطبيق واجهات عصرية (Modern UX/UI) تدعم كافة الأجهزة.
-          </p>
+        <!-- Animated Filter Bar -->
+        <div class="projects-filter-bar reveal-up" role="tablist" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-filter="all">
+            <span data-i18n="filter_all">كافة الأنظمة</span>
+            <span class="filter-count" dir="ltr">5</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="apex-erp">
+            <span data-i18n="filter_apex">أنظمة Oracle APEX &amp; ERP</span>
+            <span class="filter-count" dir="ltr">3</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="ai-tech">
+            <span data-i18n="filter_ai">الذكاء الاصطناعي Multi-Agent</span>
+            <span class="filter-count" dir="ltr">1</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="db-security">
+            <span data-i18n="filter_sec">الأمان وقواعد البيانات</span>
+            <span class="filter-count" dir="ltr">1</span>
+          </button>
         </div>
 
-        <div class="service-card">
-          <div class="service-num">03</div>
-          <h3 class="service-title" data-i18n="serv3_title">فحص وضبط أداء قواعد البيانات (Performance Tuning)</h3>
-          <p class="service-desc" data-i18n="serv3_desc">
-            تحليل استعلامات SQL البطيئة، إعادة تصميم الفهارس، قراءة تقارير AWR، وتحسين استهلاك الذاكرة والمعالج لتسريع الاستجابة بأضعاف مضاعفة.
-          </p>
-        </div>
+        <!-- Projects Grid -->
+        <div class="projects-grid" id="projectsGrid">
 
-        <div class="service-card">
-          <div class="service-num">04</div>
-          <h3 class="service-title" data-i18n="serv4_title">دمج الذكاء الاصطناعي مع أنظمة المؤسسات</h3>
-          <p class="service-desc" data-i18n="serv4_desc">
-            إضافة قدرات الذكاء الاصطناعي التوليدي، معالجة اللغة الطبيعية، والتحليل التنبؤي للبيانات مباشرة داخل واجهات وتطبيقات Oracle APEX.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Contact & Consultation Section -->
-  <section id="contact">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-badge" data-i18n="contact_badge">بدء التعاون</span>
-        <h2 class="section-title" data-i18n="contact_title">هل لديك مشروع أو تحتاج استشارة متخصصة؟</h2>
-        <p class="section-subtitle" data-i18n="contact_subtitle">تواصل معنا مباشرة لنناقش متطلبات نظامك ونحدد أفضل الحلول المعمارية والتقنية لتنفيذه.</p>
-      </div>
-
-      <div class="contact-grid">
-        <!-- Direct Contact Channels -->
-        <div class="contact-info-card">
-          <h3 style="font-size: 1.35rem; font-weight: 800;" data-i18n="contact_direct_title">قنوات التواصل المباشرة:</h3>
-
-          <!-- WhatsApp Channel -->
-          <a href="https://api.whatsapp.com/send?phone=967770000000&text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20AlKadasi%20Soft%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20Oracle%20APEX" target="_blank" class="contact-channel" rel="noopener">
-            <div class="channel-icon wa">💬</div>
-            <div class="channel-text">
-              <span class="channel-title" data-i18n="channel_wa_title">واتساب مباشر للمطور</span>
-              <span class="channel-val">محادثة فورية (WhatsApp Direct)</span>
+          <!-- Project 1: ERPSmartCore & University ERP -->
+          <article class="project-card spotlight-card reveal-up" data-category="apex-erp">
+            <div class="project-preview preview-erp">
+              <span class="project-badge-tag" dir="ltr">ENTERPRISE ERP</span>
+              <!-- Bespoke Mini Dashboard UI Mockup -->
+              <div class="mini-ui-window" dir="ltr">
+                <div class="mini-ui-bar">
+                  <span class="mini-dot"></span><span class="mini-dot"></span><span class="mini-dot"></span>
+                  <span class="mini-ui-title">ERPSmartCore • VPD Branch #101</span>
+                </div>
+                <div class="mini-ui-body">
+                  <div class="mini-kpi-row">
+                    <div class="mini-kpi"><span>STUDENTS</span><strong>25,480</strong></div>
+                    <div class="mini-kpi"><span>PAGES</span><strong>120+</strong></div>
+                    <div class="mini-kpi accent"><span>LATENCY</span><strong>0.38s</strong></div>
+                  </div>
+                  <div class="mini-bars">
+                    <span style="height:45%"></span><span style="height:68%"></span><span style="height:54%"></span>
+                    <span style="height:82%"></span><span style="height:74%"></span><span style="height:95%" class="bar-active"></span>
+                    <span style="height:88%"></span>
+                  </div>
+                </div>
+              </div>
             </div>
-          </a>
-
-          <!-- Email Channel -->
-          <a href="mailto:alkadasisoft@gmail.com" class="contact-channel">
-            <div class="channel-icon mail">✉️</div>
-            <div class="channel-text">
-              <span class="channel-title" data-i18n="channel_mail_title">البريد الإلكتروني المباشر</span>
-              <span class="channel-val">alkadasisoft@gmail.com</span>
+            <div class="project-body">
+              <div class="project-metrics-strip" dir="ltr">
+                <span>25K+ Users</span>
+                <span>120+ APEX Pages</span>
+                <span>VPD Enforced</span>
+              </div>
+              <h3 class="project-title" data-i18n="proj1_title">نظام ERPSmartCore &amp; ERP University</h3>
+              <p class="project-desc" data-i18n="proj1_desc">
+                نظام تخطيط موارد مؤسسات ضخم مصمم للجامعات والمؤسسات التعليمية الكبرى؛ يشمل الشؤون الأكاديمية، الفوترة، إدارة الطلاب، ثيمات CSS مخصصة، وعزل الفروع بتقنية VPD.
+              </p>
+              <div class="project-tech-tags" dir="ltr">
+                <span class="project-tech-tag">Oracle APEX 24.x</span>
+                <span class="project-tech-tag">VPD Multi-Branch</span>
+                <span class="project-tech-tag">Universal Theme CSS</span>
+                <span class="project-tech-tag">PL/SQL Packages</span>
+              </div>
             </div>
-          </a>
-
-          <!-- Wix Web Site Channel -->
-          <a href="https://alkadasise.wixsite.com/alkadasisoft" target="_blank" class="contact-channel" rel="noopener">
-            <div class="channel-icon web">🌐</div>
-            <div class="channel-text">
-              <span class="channel-title" data-i18n="channel_web_title">موقع الخدمات الحالي</span>
-              <span class="channel-val">alkadasise.wixsite.com/alkadasisoft</span>
-            </div>
-          </a>
-        </div>
-
-        <!-- Interactive Contact Form -->
-        <div class="contact-form-card">
-          <form id="contactForm">
-            <div class="form-group">
-              <label for="userName" class="form-label" data-i18n="form_name">الاسم الكامل</label>
-              <input type="text" id="userName" class="form-input" required data-i18n-ph="form_name_ph" placeholder="اكتب اسمك الكريم">
-            </div>
-
-            <div class="form-group">
-              <label for="userEmail" class="form-label" data-i18n="form_email">البريد الإلكتروني</label>
-              <input type="email" id="userEmail" class="form-input" required data-i18n-ph="form_email_ph" placeholder="example@domain.com">
-            </div>
-
-            <div class="form-group">
-              <label for="projectType" class="form-label" data-i18n="form_type">نوع الاستشارة أو المشروع</label>
-              <select id="projectType" class="form-select">
-                <option value="erp" data-i18n="form_type_erp">تطوير نظام ERP متكامل</option>
-                <option value="apex" data-i18n="form_type_apex">تطوير أو ترقية تطبيق Oracle APEX</option>
-                <option value="tuning" data-i18n="form_type_tuning">ضبط أداء واستشارات أوراكل (DB Tuning)</option>
-                <option value="ai" data-i18n="form_type_ai">دمج حلول الذكاء الاصطناعي</option>
-              </select>
-            </div>
-
-            <div class="form-group">
-              <label for="userMessage" class="form-label" data-i18n="form_msg">تفاصيل المشروع أو الاستفسار</label>
-              <textarea id="userMessage" class="form-textarea" required data-i18n-ph="form_msg_ph" placeholder="اشرح لنا باختصار طبيعة النظام المطلوب أو المشكلة التقنية..."></textarea>
-            </div>
-
-            <div style="display:flex; flex-wrap:wrap; gap:12px; margin-top:10px;">
-              <button type="submit" class="btn btn-primary" style="flex:1;" data-i18n="form_submit">
-                <span>إرسال عبر الواتساب فوراً</span>
-                <span>💬</span>
+            <div class="project-card-footer">
+              <button type="button" class="project-link-btn" data-project-id="proj1">
+                <span data-i18n="proj_btn_details">عرض التفاصيل المعمارية</span>
+                <svg class="dir-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
               </button>
-              <button type="button" id="emailSubmitBtn" class="btn btn-secondary" style="flex:1;" data-i18n="form_submit_mail">
-                <span>إرسال عبر البريد الإلكتروني</span>
-                <span>✉️</span>
-              </button>
+              <button type="button" class="project-inquire-btn" data-inquire-project="ERPSmartCore & University ERP" data-i18n="proj_btn_similar">اطلب نظاماً مشابهاً</button>
             </div>
-          </form>
+          </article>
+
+          <!-- Project 2: AlKadasi AI Intelligence Center -->
+          <article class="project-card spotlight-card reveal-up delay-1" data-category="ai-tech">
+            <div class="project-preview preview-ai">
+              <span class="project-badge-tag purple" dir="ltr">AI MULTI-AGENT</span>
+              <!-- Bespoke Neural Hub SVG Preview -->
+              <div class="mini-ai-hub" dir="ltr">
+                <svg class="ai-hub-svg" viewBox="0 0 260 130" fill="none">
+                  <g stroke="rgba(129,140,248,0.4)" stroke-width="1.2">
+                    <line x1="130" y1="65" x2="45" y2="28"/><line x1="130" y1="65" x2="45" y2="102"/>
+                    <line x1="130" y1="65" x2="215" y2="28"/><line x1="130" y1="65" x2="215" y2="102"/>
+                    <line x1="130" y1="65" x2="130" y2="16"/><line x1="130" y1="65" x2="130" y2="114"/>
+                  </g>
+                  <circle cx="130" cy="65" r="24" fill="rgba(99,102,241,0.22)" stroke="#818cf8" stroke-width="1.8"/>
+                  <circle cx="130" cy="65" r="34" stroke="rgba(56,189,248,0.25)" stroke-dasharray="4 4"/>
+                  <text x="130" y="69" text-anchor="middle" fill="#f8fafc" font-family="JetBrains Mono" font-size="9.5" font-weight="700">10 AI</text>
+                  <circle cx="45" cy="28" r="10" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
+                  <text x="45" y="31" text-anchor="middle" fill="#38bdf8" font-family="JetBrains Mono" font-size="6.5">RAG</text>
+                  <circle cx="45" cy="102" r="10" fill="#0f172a" stroke="#10b981" stroke-width="1.5"/>
+                  <text x="45" y="105" text-anchor="middle" fill="#10b981" font-family="JetBrains Mono" font-size="6.5">API</text>
+                  <circle cx="215" cy="28" r="10" fill="#0f172a" stroke="#c084fc" stroke-width="1.5"/>
+                  <text x="215" y="31" text-anchor="middle" fill="#c084fc" font-family="JetBrains Mono" font-size="6.5">MCP</text>
+                  <circle cx="215" cy="102" r="10" fill="#0f172a" stroke="#f59e0b" stroke-width="1.5"/>
+                  <text x="215" y="105" text-anchor="middle" fill="#f59e0b" font-family="JetBrains Mono" font-size="6.5">APEX</text>
+                  <circle cx="130" cy="16" r="6" fill="#38bdf8"/>
+                  <circle cx="130" cy="114" r="6" fill="#818cf8"/>
+                </svg>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-metrics-strip" dir="ltr">
+                <span>10 Autonomous Agents</span>
+                <span>Qdrant Vector</span>
+                <span>ORDS Feed</span>
+              </div>
+              <h3 class="project-title" data-i18n="proj2_title">AlKadasi AI Intelligence Center</h3>
+              <p class="project-desc" data-i18n="proj2_desc">
+                منصة ذكاء اصطناعي مؤتمتة متعددة الوكلاء (10 Autonomous Agents) تراقب وتقيم وتوصي بأحدث تقنيات الذكاء الاصطناعي مع واجهة REST API متوافقة مع Oracle APEX.
+              </p>
+              <div class="project-tech-tags" dir="ltr">
+                <span class="project-tech-tag">FastAPI REST</span>
+                <span class="project-tech-tag">10 Autonomous Agents</span>
+                <span class="project-tech-tag">Qdrant Vector DB</span>
+                <span class="project-tech-tag">APEX JSON Feed</span>
+              </div>
+            </div>
+            <div class="project-card-footer">
+              <button type="button" class="project-link-btn" data-project-id="proj2">
+                <span data-i18n="proj_btn_details">عرض التفاصيل المعمارية</span>
+                <svg class="dir-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </button>
+              <button type="button" class="project-inquire-btn" data-inquire-project="AlKadasi AI Intelligence Center" data-i18n="proj_btn_similar">اطلب نظاماً مشابهاً</button>
+            </div>
+          </article>
+
+          <!-- Project 3: Archive Management & ECM System -->
+          <article class="project-card spotlight-card reveal-up delay-2" data-category="db-security">
+            <div class="project-preview preview-ecm">
+              <span class="project-badge-tag emerald" dir="ltr">ECM ARCHIVING</span>
+              <!-- Bespoke ECM Workflow Mockup -->
+              <div class="mini-ui-window" dir="ltr">
+                <div class="mini-ui-bar">
+                  <span class="mini-dot"></span><span class="mini-dot"></span><span class="mini-dot"></span>
+                  <span class="mini-ui-title">Oracle Text OCR • Encrypted BLOB</span>
+                </div>
+                <div class="mini-ui-body">
+                  <div class="mini-ecm-search">
+                    <span class="ecm-search-pill">SEARCH: CONTAINS(DOC_BLOB, 'CONTRACT_2026')</span>
+                  </div>
+                  <div class="mini-pipeline">
+                    <span class="pipe-step done">DRAFT</span>
+                    <span class="pipe-arrow">→</span>
+                    <span class="pipe-step done">REVIEW</span>
+                    <span class="pipe-arrow">→</span>
+                    <span class="pipe-step active">ARCHIVED</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-metrics-strip" dir="ltr">
+                <span>14 APEX Pages</span>
+                <span>Oracle Text OCR</span>
+                <span>Immutable Audit</span>
+              </div>
+              <h3 class="project-title" data-i18n="proj3_title">Archive Management &amp; ECM System</h3>
+              <p class="project-desc" data-i18n="proj3_desc">
+                نظام أرشفة إلكتروني مؤسسي متكامل مبني بالكامل داخل Oracle Database مع 14 صفحة APEX، بحث نصي كامل بأوراكل Text، دورة حياة المستندات وسجل تدقيق تفصيلي.
+              </p>
+              <div class="project-tech-tags" dir="ltr">
+                <span class="project-tech-tag">Oracle Text OCR</span>
+                <span class="project-tech-tag">BLOB In-DB Storage</span>
+                <span class="project-tech-tag">Lifecycle Workflows</span>
+                <span class="project-tech-tag">Audit Trail Log</span>
+              </div>
+            </div>
+            <div class="project-card-footer">
+              <button type="button" class="project-link-btn" data-project-id="proj3">
+                <span data-i18n="proj_btn_details">عرض التفاصيل المعمارية</span>
+                <svg class="dir-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </button>
+              <button type="button" class="project-inquire-btn" data-inquire-project="Archive Management & ECM System" data-i18n="proj_btn_similar">اطلب نظاماً مشابهاً</button>
+            </div>
+          </article>
+
+          <!-- Project 4: Dental Clinic & Healthcare ERP -->
+          <article class="project-card spotlight-card reveal-up" data-category="apex-erp">
+            <div class="project-preview preview-dental">
+              <span class="project-badge-tag cyan" dir="ltr">HEALTHCARE ERP</span>
+              <!-- Bespoke Dental Chart & Queue Preview -->
+              <div class="mini-ui-window" dir="ltr">
+                <div class="mini-ui-bar">
+                  <span class="mini-dot"></span><span class="mini-dot"></span><span class="mini-dot"></span>
+                  <span class="mini-ui-title">Interactive Dental Chart • Clinic Suite</span>
+                </div>
+                <div class="mini-ui-body">
+                  <div class="dental-arch-row">
+                    <span class="tooth">18</span><span class="tooth">17</span><span class="tooth active">16</span>
+                    <span class="tooth">15</span><span class="tooth">14</span><span class="tooth treat">13</span>
+                    <span class="tooth">12</span><span class="tooth">11</span>
+                  </div>
+                  <div class="mini-kpi-row compact">
+                    <div class="mini-kpi"><span>QUEUE</span><strong>08 Active</strong></div>
+                    <div class="mini-kpi accent"><span>BILLING</span><strong>Synced</strong></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-metrics-strip" dir="ltr">
+                <span>Visual Dental Chart</span>
+                <span>Smart Queue</span>
+                <span>Insurance Ready</span>
+              </div>
+              <h3 class="project-title" data-i18n="proj4_title">Dental Clinic &amp; Healthcare ERP</h3>
+              <p class="project-desc" data-i18n="proj4_desc">
+                نظام متكامل لإدارة المراكز الطبية وعيادات الأسنان يشمل السجلات الإلكترونية، المخططات السنية التفاعلية، مواعيد الأطباء، الفواتير، ومتابعة خطط العلاج.
+              </p>
+              <div class="project-tech-tags" dir="ltr">
+                <span class="project-tech-tag">Interactive Dental Chart</span>
+                <span class="project-tech-tag">Appointments Queue</span>
+                <span class="project-tech-tag">Insurance Billing</span>
+              </div>
+            </div>
+            <div class="project-card-footer">
+              <button type="button" class="project-link-btn" data-project-id="proj4">
+                <span data-i18n="proj_btn_details">عرض التفاصيل المعمارية</span>
+                <svg class="dir-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </button>
+              <button type="button" class="project-inquire-btn" data-inquire-project="Dental Clinic & Healthcare ERP" data-i18n="proj_btn_similar">اطلب نظاماً مشابهاً</button>
+            </div>
+          </article>
+
+          <!-- Project 5: Advertising & Media ERP -->
+          <article class="project-card spotlight-card reveal-up delay-1" data-category="apex-erp">
+            <div class="project-preview preview-media">
+              <span class="project-badge-tag gold" dir="ltr">MEDIA ERP</span>
+              <!-- Bespoke Billboard Slot Scheduler Mockup -->
+              <div class="mini-ui-window" dir="ltr">
+                <div class="mini-ui-bar">
+                  <span class="mini-dot"></span><span class="mini-dot"></span><span class="mini-dot"></span>
+                  <span class="mini-ui-title">Billboard Matrix • Yield Analytics</span>
+                </div>
+                <div class="mini-ui-body">
+                  <div class="slot-matrix">
+                    <span class="slot booked">B-01</span><span class="slot booked">B-02</span><span class="slot avail">B-03</span><span class="slot booked">B-04</span>
+                    <span class="slot avail">S-05</span><span class="slot booked">S-06</span><span class="slot booked">S-07</span><span class="slot maint">S-08</span>
+                  </div>
+                  <div class="mini-kpi-row compact">
+                    <div class="mini-kpi"><span>OCCUPANCY</span><strong>87.4%</strong></div>
+                    <div class="mini-kpi accent"><span>CONTRACTS</span><strong>Auto-Bill</strong></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-metrics-strip" dir="ltr">
+                <span>Slot Matrix</span>
+                <span>Auto Contracts</span>
+                <span>ROI Analytics</span>
+              </div>
+              <h3 class="project-title" data-i18n="proj5_title">Advertising &amp; Media ERP</h3>
+              <p class="project-desc" data-i18n="proj5_desc">
+                حل مؤسسي لشركات الدعاية والإعلان لإدارة الحملات التسويقية، جدولة شاشات ولوحات الإعلانات الخارجية، وإدارة العقود والأقساط وتحليلات العائد المالي.
+              </p>
+              <div class="project-tech-tags" dir="ltr">
+                <span class="project-tech-tag">Billboard Matrix Scheduler</span>
+                <span class="project-tech-tag">Contract Lifecycle</span>
+                <span class="project-tech-tag">Revenue Analytics</span>
+              </div>
+            </div>
+            <div class="project-card-footer">
+              <button type="button" class="project-link-btn" data-project-id="proj5">
+                <span data-i18n="proj_btn_details">عرض التفاصيل المعمارية</span>
+                <svg class="dir-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </button>
+              <button type="button" class="project-inquire-btn" data-inquire-project="Advertising & Media ERP" data-i18n="proj_btn_similar">اطلب نظاماً مشابهاً</button>
+            </div>
+          </article>
+
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Project Architecture Modal Window -->
-  <div class="modal-overlay" id="projectModal" aria-hidden="true" role="dialog">
-    <div class="modal-dialog">
-      <div class="modal-header">
-        <h3 class="modal-title" id="modalTitle">تفاصيل النظام المعمارية</h3>
-        <button class="modal-close-btn" id="modalCloseBtn" aria-label="Close modal">&times;</button>
-      </div>
-      <div class="modal-content-body" id="modalContent">
-        <!-- Injected dynamically via script.js -->
-      </div>
-    </div>
-  </div>
+    <!-- ======================================================================
+         Interactive 4-Tier Enterprise Architecture Explorer
+         ====================================================================== -->
+    <section class="architecture-section section-spaced" id="architecture">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+            <span data-i18n="arch_badge">التكامل والمعمارية التقنية</span>
+          </span>
+          <h2 class="section-title" data-i18n="arch_title">معمارية مؤسسية متكاملة قابلة للاستكشاف الحي</h2>
+          <p class="section-subtitle" data-i18n="arch_subtitle">اضغط على أي طبقة معمارية لاستعراض تفاصيلها الهندسية أو شغّل محاكاة تدفق البيانات المباشرة.</p>
+        </div>
 
-  <!-- Footer -->
+        <div class="architecture-box spotlight-card reveal-up">
+          <!-- Interactive Flow Simulation Controls -->
+          <div class="arch-toolbar">
+            <div class="arch-toolbar-title">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span data-i18n="arch_sim_label">محاكاة تدفق البيانات المؤسسية:</span>
+            </div>
+            <div class="arch-sim-buttons">
+              <button type="button" class="arch-sim-btn active" data-sim-flow="erp" data-i18n="arch_sim_erp">معاملة ERP آمنة</button>
+              <button type="button" class="arch-sim-btn" data-sim-flow="ai" data-i18n="arch_sim_ai">استعلام وكلاء الذكاء الاصطناعي</button>
+              <button type="button" class="arch-sim-btn" data-sim-flow="vpd" data-i18n="arch_sim_vpd">فحص عزل الفروع VPD</button>
+            </div>
+          </div>
+
+          <!-- 4 Interactive Connected Tiers -->
+          <div class="arch-flow-diagram" id="archFlowDiagram">
+            <button type="button" class="arch-node active" data-tier="1">
+              <div class="arch-step-num" dir="ltr">01</div>
+              <div class="arch-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              </div>
+              <span class="arch-node-tag" dir="ltr">TIER 1: PRESENTATION</span>
+              <h4 class="arch-node-title" data-i18n="arch_node1_title">واجهات المستخدم الحديثة</h4>
+              <p class="arch-node-desc" data-i18n="arch_node1_desc">صفحات Oracle APEX سريعة الاستجابة، Universal Theme معدل، وتطبيقات ويب حديثة.</p>
+            </button>
+
+            <button type="button" class="arch-node" data-tier="2">
+              <div class="arch-step-num" dir="ltr">02</div>
+              <div class="arch-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg>
+              </div>
+              <span class="arch-node-tag" dir="ltr">TIER 2: API &amp; GATEWAY</span>
+              <h4 class="arch-node-title" data-i18n="arch_node2_title">بوابة الربط و REST Services</h4>
+              <p class="arch-node-desc" data-i18n="arch_node2_desc">خوادم ORDS و FastAPI للتبادل اللحظي للبيانات المشفرة JSON ومصادقة OAuth2.</p>
+            </button>
+
+            <button type="button" class="arch-node" data-tier="3">
+              <div class="arch-step-num" dir="ltr">03</div>
+              <div class="arch-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+              </div>
+              <span class="arch-node-tag" dir="ltr">TIER 3: LOGIC &amp; VPD</span>
+              <h4 class="arch-node-title" data-i18n="arch_node3_title">طبقة المنطق والأمان (VPD)</h4>
+              <p class="arch-node-desc" data-i18n="arch_node3_desc">حزم PL/SQL وسياسات أمان Virtual Private Database لعزل الفروع متعددة المستأجرين.</p>
+            </button>
+
+            <button type="button" class="arch-node" data-tier="4">
+              <div class="arch-step-num" dir="ltr">04</div>
+              <div class="arch-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg>
+              </div>
+              <span class="arch-node-tag" dir="ltr">TIER 4: CORE &amp; AI</span>
+              <h4 class="arch-node-title" data-i18n="arch_node4_title">قواعد البيانات ونواة الذكاء</h4>
+              <p class="arch-node-desc" data-i18n="arch_node4_desc">Oracle Database 19c/23ai مع معالجة المتجهات (AI Vector Search) ووكلاء الذكاء.</p>
+            </button>
+          </div>
+
+          <!-- Dynamic Inspector Panel -->
+          <div class="arch-inspector" id="archInspector">
+            <!-- Populated dynamically via script.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         Interactive Project Scope & Architecture Blueprint Configurator
+         ====================================================================== -->
+    <section id="estimator" class="section-spaced">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+            <span data-i18n="est_badge">مخطط المواصفات الذكي</span>
+          </span>
+          <h2 class="section-title" data-i18n="est_title">صمّم مخطط نظامك المعماري خلال ثوانٍ</h2>
+          <p class="section-subtitle" data-i18n="est_subtitle">اختر نوع المشروع والوحدات المطلوبة لنقترح لك المعمارية المثالية ونرسلها مباشرة للمطور عبر واتساب.</p>
+        </div>
+
+        <div class="estimator-grid reveal-up">
+          <!-- Left Controls -->
+          <div class="estimator-controls spotlight-card">
+            <div class="est-group">
+              <label class="est-label" data-i18n="est_step1">1. نوع الحل المؤسسي</label>
+              <div class="est-options-grid" id="estSystemType">
+                <button type="button" class="est-choice active" data-val="erp" data-i18n="est_type_erp">نظام ERP متكامل</button>
+                <button type="button" class="est-choice" data-val="apex" data-i18n="est_type_apex">تطوير / تحديث APEX</button>
+                <button type="button" class="est-choice" data-val="ecm" data-i18n="est_type_ecm">أرشفة إلكترونية ECM</button>
+                <button type="button" class="est-choice" data-val="ai" data-i18n="est_type_ai">منصة ذكاء اصطناعي</button>
+              </div>
+            </div>
+
+            <div class="est-group">
+              <label class="est-label" data-i18n="est_step2">2. الميزات والقدرات المطلوبة (متعدد)</label>
+              <div class="est-chips-wrap" id="estFeatures">
+                <button type="button" class="est-chip active" data-feat="vpd" data-i18n="est_feat_vpd">عزل فروع VPD Security</button>
+                <button type="button" class="est-chip active" data-feat="theme" data-i18n="est_feat_theme">ثيم عصري مخصص UX/UI</button>
+                <button type="button" class="est-chip" data-feat="ai_agents" data-i18n="est_feat_ai">وكلاء ذكاء اصطناعي AI</button>
+                <button type="button" class="est-chip" data-feat="ords" data-i18n="est_feat_ords">ربط REST APIs / ORDS</button>
+                <button type="button" class="est-chip" data-feat="bi" data-i18n="est_feat_bi">لوحات تحكم وتقارير تنفيذية</button>
+                <button type="button" class="est-chip" data-feat="tuning" data-i18n="est_feat_tuning">ضبط أداء AWR &amp; Indexing</button>
+              </div>
+            </div>
+
+            <div class="est-group">
+              <label class="est-label" data-i18n="est_step3">3. حجم المؤسسة ونطاق التشغيل</label>
+              <div class="est-scale-grid" id="estScale">
+                <button type="button" class="est-scale-btn" data-scale="small" data-i18n="est_scale_small">منشأة / عيادة</button>
+                <button type="button" class="est-scale-btn active" data-scale="medium" data-i18n="est_scale_medium">شركة متعددة الفروع</button>
+                <button type="button" class="est-scale-btn" data-scale="enterprise" data-i18n="est_scale_enterprise">مؤسسة كبرى / جامعة</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Dynamic Blueprint Output -->
+          <div class="estimator-summary spotlight-card">
+            <div class="est-summary-header">
+              <span class="est-blueprint-badge" dir="ltr">LIVE BLUEPRINT</span>
+              <h3 class="est-summary-title" id="estBlueprintTitle" data-i18n="est_bp_default">معمارية Enterprise ERP متعددة الفروع</h3>
+            </div>
+
+            <div class="est-kpi-pair">
+              <div class="est-kpi-box">
+                <span class="est-kpi-label" data-i18n="est_timeline_label">المدة التقديرية للتنفيذ</span>
+                <strong class="est-kpi-val text-gradient-cyan" id="estTimelineVal">6 - 10 أسابيع</strong>
+              </div>
+              <div class="est-kpi-box">
+                <span class="est-kpi-label" data-i18n="est_security_label">مستوى الأمان والموثوقية</span>
+                <strong class="est-kpi-val text-gradient-emerald" id="estSecurityVal">Banking-Grade VPD</strong>
+              </div>
+            </div>
+
+            <div class="est-stack-block">
+              <span class="est-stack-title" data-i18n="est_stack_label">المكدس التقني المقترح (Recommended Stack):</span>
+              <div class="est-stack-tags" id="estStackTags" dir="ltr">
+                <!-- Populated dynamically -->
+              </div>
+            </div>
+
+            <div class="est-deliverables" id="estDeliverables">
+              <!-- Populated dynamically -->
+            </div>
+
+            <button type="button" class="btn btn-whatsapp btn-lg est-cta-btn" id="estSendWhatsapp">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <span data-i18n="est_cta_btn">أرسل هذا المخطط عبر واتساب (771990767)</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         Services & Engineering Delivery Process
+         ====================================================================== -->
+    <section id="services" class="section-spaced">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            <span data-i18n="serv_badge">خدماتنا ومنهجية التنفيذ</span>
+          </span>
+          <h2 class="section-title" data-i18n="serv_title">حلول استشارية وتطويرية مخصصة لأعمالك</h2>
+          <p class="section-subtitle" data-i18n="serv_subtitle">نساعد الشركات والمؤسسات على تحويل عملياتها المعقدة إلى أنظمة رقمية سريعة وموثوقة.</p>
+        </div>
+
+        <!-- 4-Step Engineering Methodology Strip -->
+        <div class="process-strip reveal-up">
+          <div class="process-step">
+            <span class="process-num" dir="ltr">01</span>
+            <h4 data-i18n="proc1_title">التحليل وهندسة ERD</h4>
+            <p data-i18n="proc1_desc">دراسة العمليات ورسم المخطط العلاقي وسياسات الأمان.</p>
+          </div>
+          <div class="process-step">
+            <span class="process-num" dir="ltr">02</span>
+            <h4 data-i18n="proc2_title">بناء PL/SQL و VPD</h4>
+            <p data-i18n="proc2_desc">كتابة حزم الأعمال وعزل الفروع بصلاحيات دقيقة.</p>
+          </div>
+          <div class="process-step">
+            <span class="process-num" dir="ltr">03</span>
+            <h4 data-i18n="proc3_title">واجهات APEX العصرية</h4>
+            <p data-i18n="proc3_desc">تصميم شاشات وتقارير تفاعلية متجاوبة وسريعة.</p>
+          </div>
+          <div class="process-step">
+            <span class="process-num" dir="ltr">04</span>
+            <h4 data-i18n="proc4_title">اختبار AWR والإطلاق</h4>
+            <p data-i18n="proc4_desc">ضبط الأداء تحت الضغط والتشغيل الإنتاجي الآمن.</p>
+          </div>
+        </div>
+
+        <!-- Services Grid -->
+        <div class="services-grid">
+          <article class="service-card spotlight-card reveal-up">
+            <div class="service-card-top">
+              <div class="service-num" dir="ltr">01</div>
+              <span class="service-pill" dir="ltr">END-TO-END</span>
+            </div>
+            <h3 class="service-title" data-i18n="serv1_title">تطوير أنظمة ERP مخصصة</h3>
+            <p class="service-desc" data-i18n="serv1_desc">
+              بناء وتفصيل حلول تخطيط موارد المؤسسات وفق الاحتياجات الدقيقة لمنشأتك، مع ربط كافة الأقسام المالية والإدارية واللوجستية في لوحة تحكم واحدة.
+            </p>
+            <button type="button" class="service-action-link" data-select-service="erp">
+              <span data-i18n="serv_inquire">طلب هذه الخدمة</span>
+              <svg class="dir-arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </button>
+          </article>
+
+          <article class="service-card spotlight-card reveal-up delay-1">
+            <div class="service-card-top">
+              <div class="service-num" dir="ltr">02</div>
+              <span class="service-pill" dir="ltr">MODERN UX</span>
+            </div>
+            <h3 class="service-title" data-i18n="serv2_title">تحديث وترقية تطبيقات Oracle APEX</h3>
+            <p class="service-desc" data-i18n="serv2_desc">
+              إعادة هيكلة واجهات وتطبيقات APEX أو Oracle Forms القديمة ونقلها إلى أحدث الإصدارات مع تطبيق واجهات عصرية (Modern UX/UI) تدعم كافة الأجهزة.
+            </p>
+            <button type="button" class="service-action-link" data-select-service="apex">
+              <span data-i18n="serv_inquire">طلب هذه الخدمة</span>
+              <svg class="dir-arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </button>
+          </article>
+
+          <article class="service-card spotlight-card reveal-up delay-2">
+            <div class="service-card-top">
+              <div class="service-num" dir="ltr">03</div>
+              <span class="service-pill" dir="ltr">UP TO 10x FASTER</span>
+            </div>
+            <h3 class="service-title" data-i18n="serv3_title">فحص وضبط أداء قواعد البيانات (Performance Tuning)</h3>
+            <p class="service-desc" data-i18n="serv3_desc">
+              تحليل استعلامات SQL البطيئة، إعادة تصميم الفهارس، قراءة تقارير AWR، وتحسين استهلاك الذاكرة والمعالج لتسريع الاستجابة بأضعاف مضاعفة.
+            </p>
+            <button type="button" class="service-action-link" data-select-service="tuning">
+              <span data-i18n="serv_inquire">طلب هذه الخدمة</span>
+              <svg class="dir-arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </button>
+          </article>
+
+          <article class="service-card spotlight-card reveal-up delay-3">
+            <div class="service-card-top">
+              <div class="service-num" dir="ltr">04</div>
+              <span class="service-pill" dir="ltr">NEXT-GEN AI</span>
+            </div>
+            <h3 class="service-title" data-i18n="serv4_title">دمج الذكاء الاصطناعي مع أنظمة المؤسسات</h3>
+            <p class="service-desc" data-i18n="serv4_desc">
+              إضافة قدرات الذكاء الاصطناعي التوليدي، البحث المتجهي، ووكلاء الأتمتة المستقلين مباشرة داخل واجهات وتطبيقات Oracle APEX.
+            </p>
+            <button type="button" class="service-action-link" data-select-service="ai">
+              <span data-i18n="serv_inquire">طلب هذه الخدمة</span>
+              <svg class="dir-arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         Contact & Direct Consultation Hub
+         ====================================================================== -->
+    <section id="contact" class="section-spaced">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            <span data-i18n="contact_badge">بدء التعاون</span>
+          </span>
+          <h2 class="section-title" data-i18n="contact_title">هل لديك مشروع أو تحتاج استشارة متخصصة؟</h2>
+          <p class="section-subtitle" data-i18n="contact_subtitle">تواصل معنا مباشرة لنناقش متطلبات نظامك ونحدد أفضل الحلول المعمارية والتقنية لتنفيذه.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Direct Contact Channels -->
+          <div class="contact-info-card spotlight-card reveal-up">
+            <div class="contact-info-head">
+              <h3 data-i18n="contact_direct_title">قنوات التواصل المباشرة مع المطور</h3>
+              <span class="availability-pill">
+                <span class="pulse-dot" aria-hidden="true"></span>
+                <span data-i18n="contact_available">متاح الآن</span>
+              </span>
+            </div>
+
+            <!-- WhatsApp Direct Channel (771990767) -->
+            <div class="contact-channel-wrap">
+              <a href="https://wa.me/967771990767?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20AlKadasi%20Soft%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20Oracle%20APEX" target="_blank" rel="noopener noreferrer" class="contact-channel primary-channel">
+                <div class="channel-icon wa">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                  </svg>
+                </div>
+                <div class="channel-text">
+                  <span class="channel-title" data-i18n="channel_wa_title">واتساب مباشر للمطور</span>
+                  <span class="channel-val" dir="ltr">+967 771 990 767</span>
+                </div>
+              </a>
+              <button type="button" class="channel-copy-btn" data-copy="771990767" title="Copy Phone Number" aria-label="Copy phone number 771990767">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+              </button>
+            </div>
+
+            <!-- Direct Call Channel (771990767) -->
+            <div class="contact-channel-wrap">
+              <a href="tel:+967771990767" class="contact-channel">
+                <div class="channel-icon phone">
+                  <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </div>
+                <div class="channel-text">
+                  <span class="channel-title" data-i18n="channel_phone_title">اتصال هاتفي مباشر</span>
+                  <span class="channel-val" dir="ltr">771990767</span>
+                </div>
+              </a>
+              <button type="button" class="channel-copy-btn" data-copy="771990767" title="Copy Phone Number" aria-label="Copy phone number">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+              </button>
+            </div>
+
+            <!-- Email Channel -->
+            <div class="contact-channel-wrap">
+              <a href="mailto:alkadasisw@gmail.com" class="contact-channel">
+                <div class="channel-icon mail">
+                  <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                  </svg>
+                </div>
+                <div class="channel-text">
+                  <span class="channel-title" data-i18n="channel_mail_title">البريد الإلكتروني المهني</span>
+                  <span class="channel-val" dir="ltr">alkadasisw@gmail.com</span>
+                </div>
+              </a>
+              <button type="button" class="channel-copy-btn" data-copy="alkadasisw@gmail.com" title="Copy Email" aria-label="Copy email address">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+              </button>
+            </div>
+
+            <!-- GitHub & Web Portal -->
+            <div class="contact-channel-wrap">
+              <a href="https://github.com/mohammed1-alkadasi" target="_blank" rel="noopener noreferrer" class="contact-channel">
+                <div class="channel-icon web">
+                  <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/>
+                  </svg>
+                </div>
+                <div class="channel-text">
+                  <span class="channel-title" data-i18n="channel_web_title">حساب المطور على GitHub</span>
+                  <span class="channel-val" dir="ltr">github.com/mohammed1-alkadasi</span>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Interactive Contact Form -->
+          <div class="contact-form-card spotlight-card reveal-up delay-1">
+            <form id="contactForm" novalidate>
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="userName" class="form-label" data-i18n="form_name">الاسم الكامل</label>
+                  <input type="text" id="userName" class="form-input" required data-i18n-ph="form_name_ph" placeholder="اكتب اسمك الكريم">
+                </div>
+
+                <div class="form-group">
+                  <label for="userPhone" class="form-label" data-i18n="form_phone">رقم الهاتف / الواتساب (اختياري)</label>
+                  <input type="tel" id="userPhone" class="form-input" dir="ltr" data-i18n-ph="form_phone_ph" placeholder="+967 7XX XXX XXX">
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="userEmail" class="form-label" data-i18n="form_email">البريد الإلكتروني</label>
+                  <input type="email" id="userEmail" class="form-input" dir="ltr" required data-i18n-ph="form_email_ph" placeholder="example@domain.com">
+                </div>
+
+                <div class="form-group">
+                  <label for="projectType" class="form-label" data-i18n="form_type">نوع الاستشارة أو المشروع</label>
+                  <select id="projectType" class="form-select">
+                    <option value="erp" data-i18n="form_type_erp">تطوير نظام ERP متكامل</option>
+                    <option value="apex" data-i18n="form_type_apex">تطوير أو ترقية تطبيق Oracle APEX</option>
+                    <option value="tuning" data-i18n="form_type_tuning">ضبط أداء واستشارات أوراكل (DB Tuning)</option>
+                    <option value="ai" data-i18n="form_type_ai">دمج حلول الذكاء الاصطناعي</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="userMessage" class="form-label" data-i18n="form_msg">تفاصيل المشروع أو الاستفسار</label>
+                <textarea id="userMessage" class="form-textarea" required data-i18n-ph="form_msg_ph" placeholder="اشرح لنا باختصار طبيعة النظام المطلوب أو المشكلة التقنية..."></textarea>
+              </div>
+
+              <div class="form-submit-row">
+                <button type="submit" class="btn btn-whatsapp btn-lg form-btn-flex">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                  <span data-i18n="form_submit">إرسال عبر الواتساب فوراً</span>
+                </button>
+                <button type="button" id="emailSubmitBtn" class="btn btn-secondary btn-lg form-btn-flex">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                  <span data-i18n="form_submit_mail">إرسال عبر البريد الإلكتروني</span>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======================================================================
+       Footer
+       ====================================================================== -->
   <footer class="footer">
     <div class="container">
       <div class="footer-top">
         <div>
-          <a href="#home" class="nav-brand" style="margin-bottom: 16px;">
-            <div class="brand-icon">⚡</div>
-            <div class="brand-text">
+          <a href="#home" class="nav-brand footer-brand">
+            <div class="brand-mark" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 32 32" fill="none">
+                <path d="M6 25L16 5L26 25" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M10.5 18.5H21.5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="16" cy="25.5" r="2.2" fill="#22d3ee"/>
+              </svg>
+            </div>
+            <div class="brand-text" dir="ltr">
               <span class="brand-name">AlKadasi <span class="text-gradient">Soft</span></span>
-              <span class="brand-tag">Oracle & AI Architect</span>
+              <span class="brand-tag">Oracle APEX &amp; AI Architect</span>
             </div>
           </a>
           <p class="footer-brand-desc" data-i18n="footer_desc">
@@ -687,9 +1222,10 @@
           <h4 class="footer-heading" data-i18n="footer_quick_links">روابط سريعة</h4>
           <ul class="footer-list">
             <li><a href="#home" class="footer-link" data-i18n="nav_home">الرئيسة</a></li>
-            <li><a href="#capabilities" class="footer-link" data-i18n="nav_capabilities">الكفاءات والتقنيات</a></li>
-            <li><a href="#projects" class="footer-link" data-i18n="nav_projects">الأنظمة والمشاريع</a></li>
-            <li><a href="#architecture" class="footer-link" data-i18n="nav_architecture">المعمارية المؤسسية</a></li>
+            <li><a href="#capabilities" class="footer-link" data-i18n="nav_capabilities">الكفاءات</a></li>
+            <li><a href="#projects" class="footer-link" data-i18n="nav_projects">الأنظمة</a></li>
+            <li><a href="#architecture" class="footer-link" data-i18n="nav_architecture">المعمارية</a></li>
+            <li><a href="#estimator" class="footer-link" data-i18n="nav_estimator">مخطط المشروع</a></li>
           </ul>
         </div>
 
@@ -698,7 +1234,7 @@
           <ul class="footer-list">
             <li><a href="#services" class="footer-link">Enterprise ERP Solutions</a></li>
             <li><a href="#services" class="footer-link">Oracle APEX Modernization</a></li>
-            <li><a href="#services" class="footer-link">PL/SQL & DB Tuning</a></li>
+            <li><a href="#services" class="footer-link">PL/SQL &amp; AWR DB Tuning</a></li>
             <li><a href="#services" class="footer-link">Multi-Agent AI Integration</a></li>
           </ul>
         </div>
@@ -706,23 +1242,109 @@
         <div>
           <h4 class="footer-heading" data-i18n="footer_contact_info">معلومات الاتصال</h4>
           <ul class="footer-list">
-            <li><span style="color:var(--text-secondary);">📧 alkadasisoft@gmail.com</span></li>
-            <li><span style="color:var(--text-secondary);">🌐 alkadasise.wixsite.com</span></li>
-            <li><span style="color:var(--accent-emerald);">● متاح للمشاريع والاستشارات</span></li>
+            <li>
+              <a href="tel:+967771990767" class="footer-link footer-contact-item" dir="ltr">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <span>+967 771 990 767</span>
+              </a>
+            </li>
+            <li>
+              <a href="mailto:alkadasisw@gmail.com" class="footer-link footer-contact-item" dir="ltr">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <span>alkadasisw@gmail.com</span>
+              </a>
+            </li>
+            <li class="footer-status-item">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span data-i18n="footer_available">متاح للمشاريع والاستشارات</span>
+            </li>
           </ul>
         </div>
       </div>
 
       <div class="footer-bottom">
         <p data-i18n="footer_rights">جميع الحقوق محفوظة © 2026 AlKadasi Soft. تم التطوير بأعلى معايير الجودة المؤسسية.</p>
-        <div style="display:flex; gap:16px;">
-          <a href="#home" class="footer-link">↑ العودة للأعلى</a>
+        <div class="footer-bottom-actions">
+          <button type="button" class="footer-cmd-hint" id="footerCmdTrigger" dir="ltr">Ctrl + K</button>
+          <a href="#home" class="footer-link" data-i18n="back_to_top">العودة للأعلى ↑</a>
         </div>
       </div>
     </div>
   </footer>
 
-  <!-- Javascript -->
+  <!-- ======================================================================
+       Rich Tabbed Project Case-Study Modal
+       ====================================================================== -->
+  <div class="modal-overlay" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="modal-tag" id="modalTag" dir="ltr">ENTERPRISE ARCHITECTURE</span>
+          <h3 class="modal-title" id="modalTitle">تفاصيل النظام المعمارية</h3>
+        </div>
+        <button type="button" class="modal-close-btn" id="modalCloseBtn" aria-label="Close modal">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+      <div class="modal-tabs" role="tablist">
+        <button type="button" class="modal-tab-btn active" data-modal-tab="overview" data-i18n="modal_tab_overview">نظرة عامة</button>
+        <button type="button" class="modal-tab-btn" data-modal-tab="architecture" data-i18n="modal_tab_arch">المعمارية والأمان</button>
+        <button type="button" class="modal-tab-btn" data-modal-tab="metrics" data-i18n="modal_tab_metrics">المقاييس والنتائج</button>
+      </div>
+      <div class="modal-content-body" id="modalContent">
+        <!-- Populated dynamically -->
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary btn-sm" id="modalCloseFooterBtn" data-i18n="modal_close">إغلاق</button>
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm" id="modalWhatsappBtn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          <span data-i18n="modal_request_btn">اطلب نظاماً مشابهاً عبر واتساب</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       Quick Command Palette (Ctrl + K / Cmd + K)
+       ====================================================================== -->
+  <div class="cmd-overlay" id="cmdPalette" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Quick Command Palette">
+    <div class="cmd-dialog">
+      <div class="cmd-input-row">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="text" id="cmdInput" class="cmd-input" autocomplete="off" data-i18n-ph="cmd_placeholder" placeholder="ابحث عن قسم، مشروع، أو إجراء سريع...">
+        <kbd class="cmd-esc" dir="ltr">ESC</kbd>
+      </div>
+      <div class="cmd-list" id="cmdList" role="listbox">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       Floating Quick Dock (WhatsApp Direct 771990767 + Progress Back-to-Top)
+       ====================================================================== -->
+  <div class="floating-dock">
+    <button type="button" class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll to top" title="Back to top">
+      <svg class="progress-ring" width="46" height="46" viewBox="0 0 46 46">
+        <circle class="progress-ring-bg" cx="23" cy="23" r="20" stroke-width="2.5" fill="none"/>
+        <circle class="progress-ring-fill" id="scrollRingFill" cx="23" cy="23" r="20" stroke-width="2.5" fill="none"/>
+      </svg>
+      <svg class="top-arrow-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m18 15-6-6-6 6"/></svg>
+    </button>
+
+    <a href="https://wa.me/967771990767?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20AlKadasi%20Soft%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D8%A8%D8%AE%D8%B5%D9%88%D8%B5%20%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9%20%D8%AA%D9%82%D9%86%D9%8A%D8%A9" target="_blank" rel="noopener noreferrer" class="floating-wa-btn" aria-label="WhatsApp Direct 771990767">
+      <span class="wa-pulse-ring" aria-hidden="true"></span>
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+      </svg>
+      <span class="wa-tooltip" dir="ltr">771990767</span>
+    </a>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <!-- Main Interactive Engine -->
   <script src="script.js"></script>
 </body>
 </html>

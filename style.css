@@ -585,25 +585,34 @@ body[dir="ltr"] {
 }
 
 .brand-mark {
-  width: 42px;
-  height: 42px;
+  width: 44px;
+  height: 44px;
   border-radius: 12px;
-  background: linear-gradient(135deg, rgba(14, 165, 233, 0.16), rgba(99, 102, 241, 0.2));
-  border: 1px solid rgba(56, 189, 248, 0.4);
+  background: #040d21;
+  border: 1px solid rgba(56, 189, 248, 0.45);
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #f8fafc;
-  box-shadow: 0 4px 18px rgba(14, 165, 233, 0.25);
+  overflow: hidden;
+  padding: 0;
+  box-shadow: 0 4px 18px rgba(14, 165, 233, 0.3);
   transition: transform var(--t-fast), box-shadow var(--t-fast);
 }
+.brand-logo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: inherit;
+}
 [data-theme="light"] .brand-mark {
-  background: linear-gradient(135deg, #0284c7, #4f46e5);
-  border-color: transparent;
+  background: #040d21;
+  border-color: rgba(2, 132, 199, 0.42);
+  box-shadow: 0 4px 14px rgba(2, 132, 199, 0.24);
 }
 .nav-brand:hover .brand-mark {
   transform: scale(1.06);
-  box-shadow: 0 6px 24px rgba(14, 165, 233, 0.42);
+  box-shadow: 0 6px 24px rgba(14, 165, 233, 0.48);
 }
 
 .brand-text {
